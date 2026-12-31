@@ -14,7 +14,7 @@ For **every** project task, refer to the project brief first:
 
 - The user is **Nirmal Kumar (M4)**, **Platform and DevOps** in Sprint 1. All other seats are Not available.
   Credit Solution Architect (M2) and Trust and Eval (M5) work to the role and seat, not to a person, except the options matrix,
-  ADR-001, cost model, success criteria and risk register, which Nirmal drafted as cover (inputs from the sponsor interview, I-1). The rotation is in `README.md`.
+  ADR-001, cost model, success criteria and baseline, risk register and data-sensitivity inventory, which Nirmal drafted as cover (inputs from the sponsor interview, I-1). The rotation is in `README.md`.
 - Client Lead (M1) is **Rahul Joshi (fictional team member)**. Always label him as a fictional team member. Nirmal drafted the Client Lead
   deliverables as cover; Rahul Joshi is the Client Lead reviewer and readout presenter.
 - AI Builder has no available owner in Sprint 1: flag, don't assign.

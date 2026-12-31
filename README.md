@@ -34,8 +34,8 @@ Sprint 1 owners of each deliverable:
 |-------------|-------|---------------------|
 | Stakeholder map, discovery notes (7 interviews), system inventory | `docs/01-discovery/` | Nirmal Kumar (interviews); Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover) (map) |
 | Pain-point screen, problem statement | `docs/01-discovery/` | Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover) |
-| Success criteria, risk register, data-sensitivity inventory | `docs/01-discovery/`, `docs/05-security/` | Success criteria: drafted by Nirmal Kumar (cover for M5); risk register: drafted by Nirmal Kumar (cover for M5); inventory: Trust & Eval (M5) |
-| Success-criteria baseline data, process maps, value narrative, ROI model v1 | `docs/02-value/README.md` | Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover); Trust & Eval (M5, criteria baseline) |
+| Success criteria, risk register, data-sensitivity inventory | `docs/01-discovery/`, `docs/05-security/` | Success criteria: drafted by Nirmal Kumar (cover for M5); risk register, inventory: drafted by Nirmal Kumar (cover for M5) |
+| Success-criteria baseline data, process maps, value narrative, ROI model v1 | `docs/02-value/README.md` | Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover), incl. criteria baseline (cover for M5) |
 | Token and AWS cost model, options A/B/C (Pricing Calculator) | `docs/03-options/README.md#cost-model` | Drafted by Nirmal Kumar (cover for M2), incl. AWS price data and calculator |
 | Options matrix, ADR-001 | `docs/03-options/` | Drafted by Nirmal Kumar (cover for M2) |
 | Data profile and spike log; synthetic data pack | `docs/01-discovery/data-profile.md`, `data/synthetic/` | AI Builder: *not available, cover needed* |

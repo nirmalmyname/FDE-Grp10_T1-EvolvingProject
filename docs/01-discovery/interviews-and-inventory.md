@@ -23,6 +23,8 @@ Those notes also hold the cross-interview synthesis, the tensions to resolve and
 
 ## Data sensitivity inventory (seed, Trust and Eval)
 
+Owner: Trust and Eval (M5) seat; drafted by Nirmal Kumar (cover).
+
 | Data item | Classification | Where it may flow | Control |
 |-----------|----------------|-------------------|---------|
 | SSI account numbers | Confidential | Tool boundary only; never in prompts, logs, traces or emails in clear | `sdc.guardrails.redaction` masking; Bedrock Guardrails PII (3.7) |
