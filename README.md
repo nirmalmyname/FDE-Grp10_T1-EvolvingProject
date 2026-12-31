@@ -34,10 +34,10 @@ Sprint 1 owners of each deliverable:
 |-------------|-------|---------------------|
 | Stakeholder map, discovery notes (7 interviews), system inventory | `docs/01-discovery/` | Nirmal Kumar (interviews); Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover) (map) |
 | Pain-point screen, problem statement | `docs/01-discovery/` | Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover) |
-| Success criteria, risk register, data-sensitivity inventory | `docs/01-discovery/`, `docs/05-security/` | Trust & Eval (M5) |
+| Success criteria, risk register, data-sensitivity inventory | `docs/01-discovery/`, `docs/05-security/` | Success criteria: drafted by Nirmal Kumar (cover for M5); risk register, inventory: Trust & Eval (M5) |
 | Success-criteria baseline data, process maps, value narrative, ROI model v1 | `docs/02-value/README.md` | Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover); Trust & Eval (M5, criteria baseline) |
 | Token and AWS cost model, options A/B/C (Pricing Calculator) | `docs/03-options/README.md#cost-model` | Solution Architect (M2); AWS price data by Nirmal Kumar |
-| Options matrix, ADR-001 | `docs/03-options/` | Solution Architect (M2) |
+| Options matrix, ADR-001 | `docs/03-options/` | Options matrix: drafted by Nirmal Kumar (cover for M2); ADR-001: Solution Architect (M2) |
 | Data profile and spike log; synthetic data pack | `docs/01-discovery/data-profile.md`, `data/synthetic/` | AI Builder: *not available, cover needed* |
 | Repo and CI skeleton; budgets and cost alarms | `README.md`, `Makefile`, `.github/workflows/ci.yml`, `infra/budgets/` | Nirmal Kumar (Platform & DevOps) |
 | Role logs and handover notes | `docs/role-logs/` | Nirmal Kumar; Rahul Joshi (fictional team member) (to add) |
