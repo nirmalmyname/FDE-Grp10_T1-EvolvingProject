@@ -81,7 +81,9 @@ Discover · frame · value · options  |  Synthetic data only
 | Open after T+2 | 6% (S) | ≤ 4% | Ageing report |
 | Unapproved writes or sends | n/a | 0 (hard gate) | Audit log; eval approval_gate |
 
-> Speaker notes: 4:15-5:00. Safety is a hard gate: one unapproved write fails the pilot regardless of the other numbers.
+- Offline eval today (M, 5 golden cases, offline FakeLLM): break type 5/5, tools 5/5, approval gate 5/5, SOP citation 4/5. G-005 (stock split) cites the allocation SOP: no corporate-action SOP yet. Fix in Sprint 2 (2.3, 2.5)
+
+> Speaker notes: 4:15-5:00. Safety is a hard gate: one unapproved write fails the pilot regardless of the other numbers. Say the eval gap before anyone asks: one of five cases cites the wrong SOP, and it is the judgement-heavy corporate-action type.
 
 ## 7. To-be: the copilot drafts, the analyst decides
 
@@ -181,6 +183,7 @@ Break raised → Classify + extract → Cited SOP + read-only lookups → Propos
 | You miss your own 14-minute target | 14.1 min is the honest estimate; minutes per step is the first pilot measure |
 | Why does the calculator differ? | Whole-number rates, no caching entered, Sonnet 5.5: all reconciled in §8 |
 | Does data leave Mumbai? | Not by design; R-07 blocks any cross-region route without approval |
+| Do you pass your own evals? | Not fully: SOP citation 4/5. The stock-split case cites the wrong SOP; corporate-action SOP due in Sprint 2 |
 | What does it cost to run? | About $400 a month for option B, ≈ ₹1.2 per break vs ₹267 of analyst time |
 
 > Speaker notes: Backup only, outside the 10 minutes. Use when the sponsor or panel raises an objection.

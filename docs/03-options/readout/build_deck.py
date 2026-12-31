@@ -146,8 +146,13 @@ SLIDES = [
         ],
         "col_widths": [3.4, 2.0, 2.2, 4.7],
         "highlight_row": 6,
+        "bullets": [
+            "Offline eval today (M, 5 golden cases, offline FakeLLM): break type 5/5, tools 5/5, approval gate 5/5, "
+            "SOP citation 4/5. G-005 (stock split) cites the allocation SOP: no corporate-action SOP yet. Fix in Sprint 2 (2.3, 2.5)",
+        ],
         "notes": "4:15-5:00. Safety is a hard gate: one unapproved write fails the pilot regardless of "
-        "the other numbers.",
+        "the other numbers. Say the eval gap before anyone asks: one of five cases cites the wrong SOP, "
+        "and it is the judgement-heavy corporate-action type.",
     },
     {
         "title": "To-be: the copilot drafts, the analyst decides",
@@ -319,6 +324,10 @@ SLIDES = [
             [
                 "Does data leave Mumbai?",
                 "Not by design; R-07 blocks any cross-region route without approval",
+            ],
+            [
+                "Do you pass your own evals?",
+                "Not fully: SOP citation 4/5. The stock-split case cites the wrong SOP; corporate-action SOP due in Sprint 2",
             ],
             [
                 "What does it cost to run?",
