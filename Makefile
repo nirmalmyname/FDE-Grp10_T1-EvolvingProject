@@ -1,4 +1,4 @@
-.PHONY: install dev-api dev-web dev-web-studio smoke test lint format eval check
+.PHONY: install dev-api dev-web dev-web-studio smoke data cost-model value-model budgets-deploy budgets-check test lint format eval check
 
 install:          ## install backend + frontend dependencies
 	cd backend && uv sync
@@ -15,6 +15,21 @@ dev-web-studio:   ## React dev server behind the SageMaker Studio Jupyter proxy
 
 smoke:            ## increment 1.0: one real Bedrock Converse call (needs SDC_BEDROCK_MODEL_ID)
 	cd backend && uv run python scripts/converse_smoke.py
+
+data:             ## regenerate the synthetic data pack (data/synthetic + success-criteria baseline)
+	cd backend && uv run python scripts/generate_synthetic_data.py
+
+cost-model:       ## regenerate the A/B/C cost model tables in docs/03-options/README.md
+	python3 docs/03-options/cost_model.py
+
+value-model: cost-model   ## regenerate success-criteria baseline + ROI tables in docs/02-value/README.md
+	python3 docs/02-value/roi_model.py > /dev/null
+
+budgets-deploy:   ## Sprint 1 budgets + cost alarms (EMAIL=you@example.com [LIMIT=500] [BEDROCK_LIMIT=150])
+	infra/budgets/budgets.sh deploy $(EMAIL) $(or $(LIMIT),500) $(or $(BEDROCK_LIMIT),150)
+
+budgets-check:    ## "budget alarm checked": spend vs limit and alert state
+	infra/budgets/budgets.sh check
 
 lint:
 	cd backend && uv run ruff check . && uv run ruff format --check .

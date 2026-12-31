@@ -1,0 +1,133 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  Settlement Desk Copilot - Sprint 1 budgets and cost alarms (brief section 3, Platform and DevOps).
+  Monthly budgets for the whole sandbox account and for Amazon Bedrock, alerting at 50/80/100% actual and
+  100% forecast, plus an optional Cost Anomaly Detection monitor. Billing data only; no client data.
+
+Parameters:
+  AlertEmail:
+    Type: String
+    Description: Email that receives budget and anomaly alerts (confirm the SNS subscription email).
+    AllowedPattern: "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+  MonthlyLimitUsd:
+    Type: Number
+    Default: 500
+    MinValue: 1
+    Description: >-
+      Account budget. Default = option B run cost $392/month (docs/03-options/README.md#cost-model)
+      plus ~25% headroom for S3, logs and dev experiments (A). Replace with the sponsor's pilot cap.
+  BedrockLimitUsd:
+    Type: Number
+    Default: 150
+    MinValue: 1
+    Description: >-
+      Bedrock budget. Option B tokens are ~$18/month; the rest covers dev and eval runs, including
+      option C experiments at ~$18 per 340-case eval run (A).
+  AnomalyThresholdUsd:
+    Type: Number
+    Default: 20
+    MinValue: 1
+    Description: Alert when a single cost anomaly's total impact reaches this many USD.
+  EnableAnomalyMonitor:
+    Type: String
+    Default: "true"
+    AllowedValues: ["true", "false"]
+    Description: Set false if the account already has a SERVICE dimensional anomaly monitor (one allowed per account).
+
+Conditions:
+  CreateAnomalyMonitor: !Equals [!Ref EnableAnomalyMonitor, "true"]
+
+Resources:
+  AlertTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: sdc-cost-alerts
+      Tags:
+        - { Key: Project, Value: sdc }
+        - { Key: Owner, Value: platform-devops }
+
+  AlertTopicPolicy:
+    Type: AWS::SNS::TopicPolicy
+    Properties:
+      Topics: [!Ref AlertTopic]
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AllowBudgetsAndCostAnomalyToPublish
+            Effect: Allow
+            Principal:
+              Service: [budgets.amazonaws.com, costalerts.amazonaws.com]
+            Action: sns:Publish
+            Resource: !Ref AlertTopic
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+
+  AlertEmailSubscription:
+    Type: AWS::SNS::Subscription
+    Properties:
+      TopicArn: !Ref AlertTopic
+      Protocol: email
+      Endpoint: !Ref AlertEmail
+
+  AccountBudget:
+    Type: AWS::Budgets::Budget
+    DependsOn: AlertTopicPolicy
+    Properties:
+      Budget:
+        BudgetName: sdc-account-monthly
+        BudgetType: COST
+        TimeUnit: MONTHLY
+        BudgetLimit: { Amount: !Ref MonthlyLimitUsd, Unit: USD }
+      NotificationsWithSubscribers:
+        - Notification: { NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 50, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: SNS, Address: !Ref AlertTopic }]
+        - Notification: { NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 80, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: SNS, Address: !Ref AlertTopic }]
+        - Notification: { NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 100, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: SNS, Address: !Ref AlertTopic }]
+        - Notification: { NotificationType: FORECASTED, ComparisonOperator: GREATER_THAN, Threshold: 100, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: SNS, Address: !Ref AlertTopic }]
+
+  BedrockBudget:
+    Type: AWS::Budgets::Budget
+    DependsOn: AlertTopicPolicy
+    Properties:
+      Budget:
+        BudgetName: sdc-bedrock-monthly
+        BudgetType: COST
+        TimeUnit: MONTHLY
+        BudgetLimit: { Amount: !Ref BedrockLimitUsd, Unit: USD }
+        CostFilters:
+          Service: ["Amazon Bedrock"]
+      NotificationsWithSubscribers:
+        - Notification: { NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 80, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: SNS, Address: !Ref AlertTopic }]
+        - Notification: { NotificationType: FORECASTED, ComparisonOperator: GREATER_THAN, Threshold: 100, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: SNS, Address: !Ref AlertTopic }]
+
+  CostAnomalyMonitor:
+    Type: AWS::CE::AnomalyMonitor
+    Condition: CreateAnomalyMonitor
+    Properties:
+      MonitorName: sdc-service-anomalies
+      MonitorType: DIMENSIONAL
+      MonitorDimension: SERVICE
+
+  CostAnomalySubscription:
+    Type: AWS::CE::AnomalySubscription
+    Condition: CreateAnomalyMonitor
+    DependsOn: AlertTopicPolicy
+    Properties:
+      SubscriptionName: sdc-anomaly-alerts
+      Frequency: IMMEDIATE
+      MonitorArnList: [!Ref CostAnomalyMonitor]
+      Subscribers: [{ Type: SNS, Address: !Ref AlertTopic }]
+      ThresholdExpression: !Sub >-
+        {"Dimensions":{"Key":"ANOMALY_TOTAL_IMPACT_ABSOLUTE","MatchOptions":["GREATER_THAN_OR_EQUAL"],"Values":["${AnomalyThresholdUsd}"]}}
+
+Outputs:
+  AlertTopicArn:
+    Value: !Ref AlertTopic
+  Budgets:
+    Value: "sdc-account-monthly, sdc-bedrock-monthly"

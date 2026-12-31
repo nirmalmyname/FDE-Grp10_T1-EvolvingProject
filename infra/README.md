@@ -9,4 +9,5 @@ Planned stacks (see Appendix A of the brief):
 - AgentCore Runtime / Gateway for the agent and MCP tools
 - API Gateway, Step Functions (end-of-day batch), EventBridge, SQS + DLQ
 - One least-privilege IAM role per tool / agent, Secrets Manager
-- Budgets and cost alarms (Sprint 1), CloudWatch dashboards and alarms
+- **Budgets and cost alarms (Sprint 1): done in [`budgets/`](budgets/)** (CloudFormation; port to CDK/Terraform in 4.6)
+- CloudWatch dashboards and alarms (Sprint 4)
