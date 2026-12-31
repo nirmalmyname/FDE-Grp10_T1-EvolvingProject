@@ -23,7 +23,9 @@ class LLMClient(Protocol):
 
 
 class BedrockConverseClient:
-    def __init__(self, model_id: str, region: str, max_tokens: int = 1024) -> None:
+    def __init__(
+        self, model_id: str, region: str, max_tokens: int = 1024, temperature: float | None = None
+    ) -> None:
         import boto3  # imported lazily so offline runs don't need AWS config
 
         if not model_id:
@@ -31,13 +33,18 @@ class BedrockConverseClient:
         self._client = boto3.client("bedrock-runtime", region_name=region)
         self._model_id = model_id
         self._max_tokens = max_tokens
+        # Newer Claude models (e.g. Haiku 5.5) reject `temperature`: only send it when set.
+        self._temperature = temperature
 
     def converse(self, system: str, user: str) -> LLMResponse:
+        inference_config: dict[str, float | int] = {"maxTokens": self._max_tokens}
+        if self._temperature is not None:
+            inference_config["temperature"] = self._temperature
         resp = self._client.converse(
             modelId=self._model_id,
             system=[{"text": system}],
             messages=[{"role": "user", "content": [{"text": user}]}],
-            inferenceConfig={"maxTokens": self._max_tokens, "temperature": 0},
+            inferenceConfig=inference_config,
         )
         text = "".join(c.get("text", "") for c in resp["output"]["message"]["content"])
         usage = resp.get("usage", {})

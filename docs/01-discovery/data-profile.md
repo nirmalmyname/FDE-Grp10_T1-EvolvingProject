@@ -24,7 +24,7 @@
 
 | # | Date | Question | What we did | Result | Decision |
 |---|------|----------|-------------|--------|----------|
-| S-1 | Day 3 | Does the sandbox reach Bedrock Converse? | `make smoke` (`backend/scripts/converse_smoke.py`) | _Seat holder to record model id, latency and tokens in/out here_ | Increment 1.0 evidence |
+| S-1 | 2026-12-31 (Nirmal Kumar) | Does the sandbox reach Bedrock Converse? | `converse_smoke.py --model-id in.anthropic.claude-haiku-5-5 --region ap-south-1`, 3 runs, generic prompt with no client data | **Yes (M):** 3/3 OK, ~1.4 s latency, 46 tokens in / 81–92 out, ≈ $0.00005 per call. First attempt failed: Claude Haiku 5.5 rejects `temperature`; fixed in `BedrockConverseClient` (sent only when set) with `tests/test_llm_client.py`. Only inference profiles exist in Mumbai: `in.` routes to `ap-south-1` + `ap-south-2` (Hyderabad), `global.` anywhere | Increment 1.0 done. The `in.` profile is cross-region within India: needs EA + InfoSec approval before real data (R-07) |
 | S-2 | Day 4 | Can the skeleton triage and pause for approval offline? | `make eval` (FakeLLM, local keyword retriever) on 5 golden cases | break_type 5/5, tools 5/5, approval_gate 5/5, **sop_hit 4/5** | Approval gate holds. Sprint 2 builds on this graph. |
 | S-3 | Day 4 | Why does G-005 (corporate action) miss its SOP? | Inspected local retriever hits | The corporate-action guidance is one short paragraph in SOP-099 §3. Keyword overlap ranks other SOPs higher. | Add a dedicated corporate-action SOP. Fix retrieval in 2.3/2.5 and re-measure. |
 | S-4 | Day 4 | Do account numbers leak? | `pytest tests/test_redaction.py`, SSI via `get_ssi` | Masked at the tool boundary | Keep. Add Bedrock Guardrails PII in 3.7. |
