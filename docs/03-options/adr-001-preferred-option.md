@@ -2,7 +2,7 @@
 
 - **Status:** accepted (Sprint 1 review)
 - **Date:** Day 5–6, Sprint 1
-- **Deciders (role):** Solution Architect (M2, author); Trust and Eval (M5, review); Client Lead: Rahul Joshi (fictional team member) (review)
+- **Deciders (role):** Solution Architect (M2) seat, author: drafted by Nirmal Kumar (cover); Trust and Eval (M5): seat not available, review pending; Client Lead: Rahul Joshi (fictional team member) (review)
 
 ## Context
 

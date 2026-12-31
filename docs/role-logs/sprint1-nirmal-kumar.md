@@ -7,8 +7,8 @@ AI-assisted: written with Claude Code (brief §4 disclosure). I can explain ever
   - *Repo and CI skeleton:* README, Makefile, CI (ruff, pytest, eval gate, vitest, build).
   - *Budgets and cost alarms:* `infra/budgets/` (account and Bedrock budgets, anomaly monitor).
   - *Sandbox ready (1.0):* first Converse call recorded in spike S-1.
-- **Support for the Architect (M2):** in-region AWS prices for `cost_model.py` and the two Pricing Calculator estimates (B $398.68, C $2,226.05).
-- **Cover (co-ownership split):** drafted the Client Lead items. These are the 7 synthetic interviews, the stakeholder map, the pain-point screen, the problem statement, the value case and ROI, and the readout. Rahul Joshi (fictional team member) is the Client Lead reviewer. I also built the AI Builder's synthetic data pack, and drafted the options matrix (M2 seat) and success criteria (M5 seat) from the sponsor interview (I-1). ADR-001 is credited to M2 and the risk register to M5.
+- **Cover for the Architect (M2):** cost model (`cost_model.py`, in-region prices), the two Pricing Calculator estimates (B $398.68, C $2,226.05), the options matrix and ADR-001.
+- **Cover (co-ownership split):** drafted the Client Lead items. These are the 7 synthetic interviews, the stakeholder map, the pain-point screen, the problem statement, the value case and ROI, and the readout. Rahul Joshi (fictional team member) is the Client Lead reviewer. I also built the AI Builder's synthetic data pack, and, for Trust and Eval (M5), drafted the success criteria and risk register. The criteria and option weights come from the sponsor interview (I-1).
 
 **What I decided and why**
 - **Mumbai region, in-region prices only:** data must stay in the approved region.
