@@ -13,8 +13,8 @@ Compliance requires four-eyes on every outbound message and no autonomous writes
 ## Options considered
 
 A. Knowledge-base copilot · B. Deterministic workflow with LLM steps · C. Agent with approval gate.
-Scored in [options-matrix.md](options-matrix.md) (A 3.75, B 4.20, C 3.25); costed in
-[token-cost-model.md](../02-value/token-cost-model.md).
+Scored in [options-matrix.md](options-matrix.md) (A 3.95, B 4.20, C 3.25); costed in the
+[cost model](README.md#cost-model) (A $392, B $392, C $1,795 per month).
 
 ## Decision
 
@@ -28,9 +28,10 @@ Build **option B** as a workflow-shaped LangGraph graph:
 
 ## Consequences (good, bad, what we will watch)
 
-- **Good:** predictable and auditable, the cheapest per break, and it fits the compliance draft-and-approve stance. It also meets the brief's Sprint 2 graph (2.6) and approval (2.8) increments.
+- **Good:** predictable and auditable, tied cheapest per break (≈ ₹1.2) with A while doing much more, and it fits the compliance draft-and-approve stance. It also meets the brief's Sprint 2 graph (2.6) and approval (2.8) increments.
 - **Bad:** it handles messy breaks less flexibly, and it does not deliver the sponsor's "full automation" wish. We need to explain why human approval stays.
 - **Watch:**
   - The escalation rate (SC-4) and corporate-action accuracy on golden set v1.
   - Whether the real cost per break stays ≤ ₹5.
+  - A leads under cost-heavy and security-heavy weights. We deliver A's knowledge base first (2.3), so that fallback is always available.
   - Revisit this ADR at the Sprint 4 readout.

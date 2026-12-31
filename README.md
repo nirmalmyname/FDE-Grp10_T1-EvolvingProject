@@ -9,16 +9,38 @@ Project brief: [`docs/00-program/Evolving_Project_Settlement_Desk_Copilot.pdf`](
 
 ## Team and roles
 
+The brief (§1) sizes teams at 4–5; Group 10 has 8 members per the programme's Sprint 1 checklist.
 Roles rotate every sprint; nobody holds the same role twice. Every merge is reviewed by someone in a
-**different** role.
+**different** role. With 8 members and 5 roles, three Sprint 1 roles are held by a pair. Each pair follows the same rotation, so the
+rule still holds for every individual.
 
-| Member | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
-|--------|----------|----------|----------|----------|
-| M1 — _name_ | Client Lead | Trust & Eval | Platform | Builder |
-| M2 — _name_ | Architect | Client Lead | Trust & Eval | Platform |
-| M3 — _name_ | Builder | Architect | Client Lead | Trust & Eval |
-| M4 — _name_ | Platform | Builder | Architect | Client Lead |
-| M5 — _name_ | Trust & Eval | Platform | Builder | Architect |
+| Member | Sprint 1 (Week 1) role | Sprint 2 | Sprint 3 | Sprint 4 |
+|--------|------------------------|----------|----------|----------|
+| M1 - _name_ | Client Lead | Trust & Eval | Platform | Builder |
+| M2 - _name_ | Solution Architect | Client Lead | Trust & Eval | Platform |
+| M3 - _name_ | AI Builder | Architect | Client Lead | Trust & Eval |
+| M4 - **Nirmal Kumar** | **Platform & DevOps** | Builder | Architect | Client Lead |
+| M5 - _name_ | Trust & Eval | Platform | Builder | Architect |
+| M6 - _name_ | Client Lead (pair with M1) | Trust & Eval | Platform | Builder |
+| M7 - _name_ | AI Builder (pair with M3) | Architect | Client Lead | Trust & Eval |
+| M8 - _name_ | Trust & Eval (pair with M5) | Platform | Builder | Architect |
+
+Sprint 1 owners of each deliverable:
+
+| Deliverable | Where | Owner (Week 1 role) |
+|-------------|-------|---------------------|
+| Stakeholder map, discovery notes (7 interviews), system inventory | `docs/01-discovery/` | Nirmal Kumar (interviews); Client Lead (map) |
+| Pain-point screen, problem statement, success criteria | `docs/01-discovery/` | Client Lead; Trust & Eval (criteria) |
+| Success-criteria baseline data, problem statement, process maps, value narrative, ROI model v1 | `docs/02-value/README.md` | Client Lead; Trust & Eval (criteria) |
+| Token and AWS cost model, options A/B/C (Pricing Calculator) | `docs/03-options/README.md#cost-model` | Solution Architect (brief §3); AWS price data by Nirmal Kumar |
+| Options matrix, ADR-001 | `docs/03-options/` | Solution Architect |
+| Risk register, data-sensitivity inventory | `docs/05-security/`, `docs/01-discovery/` | Trust & Eval |
+| Data profile and spike log | `docs/01-discovery/data-profile.md` | AI Builder |
+| Synthetic data pack (breaks, trades, SSI) | `data/synthetic/`, `make data` | AI Builder |
+| Repo and CI skeleton | `README.md`, `Makefile`, `.github/workflows/ci.yml` | Nirmal Kumar (Platform & DevOps) |
+| Budgets and cost alarms | `infra/budgets/` | Nirmal Kumar (Platform & DevOps) |
+| Role logs and handover notes | `docs/role-logs/` | Every member |
+| 10-minute executive readout (1.9) | `docs/03-options/readout/` | Client Lead (presents); whole team |
 
 ## Repository layout
 
@@ -37,9 +59,9 @@ backend/                 Python (uv, ruff, pytest)
   tests/                 pytest
   evals/                 golden_set.jsonl, run_evals.py (CI eval gate)
 frontend/                React + TypeScript (Vite, Vitest, Testing Library) — analyst ops console
-data/                    synthetic sample data only (breaks, trades, SSI, SOPs)
+data/                    synthetic data only: starter JSON + SOPs; synthetic/ pack (300 breaks, 5,000 trades, 150 counterparties)
 docs/                    00-program (PDFs), 01-discovery … 07-runbook — one folder per artefact area
-infra/                   CDK or Terraform (Sprint 4)
+infra/                   budgets/ (Sprint 1 budgets + cost alarms); CDK or Terraform core stack (Sprint 4)
 .github/workflows/       CI: ruff, pytest, eval gate, typecheck, vitest, build
 ```
 
@@ -82,6 +104,8 @@ make test           # pytest + vitest
 make lint           # ruff check/format + tsc
 make format         # auto-fix with ruff
 make eval           # offline eval over evals/golden_set.jsonl
+make data           # regenerate the synthetic data pack
+make value-model    # regenerate cost model (03-options) + baseline/ROI tables (02-value)
 make check          # everything CI runs
 
 cd backend && uv add <pkg>            # runtime dependency

@@ -1,0 +1,151 @@
+{
+  "seed": 20261231,
+  "counts": {
+    "counterparties": 150,
+    "ssi_rows": 291,
+    "trades": 5000,
+    "breaks": 300,
+    "kpi_days": 22
+  },
+  "breaks": {
+    "mean_handling_min": 22.0,
+    "mean_steps_min": {
+      "read_sop": 7.9,
+      "check_records": 8.0,
+      "write_email": 4.1,
+      "log": 2.0
+    },
+    "escalated_pct": 35.0,
+    "open_after_t2_pct": 6.3,
+    "settlement_failed_pct": 8.0,
+    "manual_tag_accuracy_pct": 88.0,
+    "message_needed_pct": 74.7,
+    "second_round_email_pct": 26.8,
+    "mean_counterparty_wait_min": 283,
+    "inbound_message_pct": 44.3,
+    "inbound_message_words_mean": 189,
+    "inbound_message_words_p95": 502,
+    "description_words_mean": 12.1,
+    "approval_required_pct": 90.7,
+    "four_eyes_breaches": 0,
+    "full_account_in_notes": 3,
+    "by_type": {
+      "ssi_mismatch": {
+        "count": 84,
+        "share": 0.28,
+        "mean_handling_min": 19.1,
+        "mean_steps_min": {
+          "read_sop": 6.9,
+          "check_records": 6.2,
+          "write_email": 4.3,
+          "log": 1.7
+        },
+        "escalated_pct": 25.0,
+        "open_after_t2_pct": 3.6,
+        "message_needed_pct": 95.2,
+        "mean_wait_min": 279
+      },
+      "missing_or_wrong_allocation": {
+        "count": 60,
+        "share": 0.2,
+        "mean_handling_min": 15.3,
+        "mean_steps_min": {
+          "read_sop": 5.5,
+          "check_records": 6.6,
+          "write_email": 1.8,
+          "log": 1.4
+        },
+        "escalated_pct": 15.0,
+        "open_after_t2_pct": 3.3,
+        "message_needed_pct": 35.0,
+        "mean_wait_min": 231
+      },
+      "price_or_quantity_mismatch": {
+        "count": 51,
+        "share": 0.17,
+        "mean_handling_min": 21.1,
+        "mean_steps_min": {
+          "read_sop": 7.6,
+          "check_records": 7.1,
+          "write_email": 4.4,
+          "log": 1.9
+        },
+        "escalated_pct": 35.3,
+        "open_after_t2_pct": 5.9,
+        "message_needed_pct": 90.2,
+        "mean_wait_min": 283
+      },
+      "unmatched_confirmation": {
+        "count": 45,
+        "share": 0.15,
+        "mean_handling_min": 19.7,
+        "mean_steps_min": {
+          "read_sop": 7.1,
+          "check_records": 6.3,
+          "write_email": 4.5,
+          "log": 1.8
+        },
+        "escalated_pct": 31.1,
+        "open_after_t2_pct": 6.7,
+        "message_needed_pct": 100,
+        "mean_wait_min": 328
+      },
+      "insufficient_securities": {
+        "count": 33,
+        "share": 0.11,
+        "mean_handling_min": 32.9,
+        "mean_steps_min": {
+          "read_sop": 11.8,
+          "check_records": 13.8,
+          "write_email": 4.3,
+          "log": 3.0
+        },
+        "escalated_pct": 69.7,
+        "open_after_t2_pct": 15.2,
+        "message_needed_pct": 39.4,
+        "mean_wait_min": 254
+      },
+      "corporate_action_impact": {
+        "count": 27,
+        "share": 0.09,
+        "mean_handling_min": 38.7,
+        "mean_steps_min": {
+          "read_sop": 13.9,
+          "check_records": 14.1,
+          "write_email": 7.2,
+          "log": 3.5
+        },
+        "escalated_pct": 74.1,
+        "open_after_t2_pct": 11.1,
+        "message_needed_pct": 70.4,
+        "mean_wait_min": 276
+      }
+    }
+  },
+  "trades": {
+    "asset_mix_pct": {
+      "equity": 54.1,
+      "etf": 15.4,
+      "bond": 30.5
+    },
+    "block_pct": 12.1,
+    "csv_row_chars_mean": 179
+  },
+  "ssi": {
+    "changed_last_30d_pct": 14.1,
+    "csv_row_chars_mean": 182
+  },
+  "kpis": {
+    "breaks_total": 1231.1,
+    "mean_handling_min": 22.2,
+    "escalated_pct": 34.8,
+    "open_after_t2_pct": 5.6,
+    "settlement_fails": 91.4,
+    "manual_tag_accuracy_pct": 87.3,
+    "second_round_email_pct": 26.6,
+    "analyst_hours": 456,
+    "handling_cost_inr": 328284.6,
+    "four_eyes_breaches_total": 0,
+    "account_numbers_in_notes_total": 304
+  }
+}

@@ -1,0 +1,292 @@
+ssi_id,counterparty_id,counterparty_name,counterparty_type,country,currency,asset_class_scope,custodian,custodian_bic,account_number,place_of_settlement,effective_from,last_verified,changed_last_30d,status,classification
+SSI-0001,CP-001,Indigo Investments (synthetic),custodian,GB,GBP,all,Silverline Depository Services (synthetic),SYNGGBWDXXX,ACCT-12065379,CREST,2026-01-27,2026-11-19,False,active,CONFIDENTIAL
+SSI-0002,CP-002,Lumen Asset Management (synthetic),broker_dealer,HK,HKD,equity,Meridian Securities Services (synthetic),SYNEHKWAXXX,ACCT-34962883,CCASS,2023-11-11,2026-04-11,False,active,CONFIDENTIAL
+SSI-0003,CP-002,Lumen Asset Management (synthetic),broker_dealer,HK,HKD,bond,Tidewater Global Custody (synthetic),SYNAHKPGXXX,ACCT-36364559,Euroclear,2026-03-28,2026-06-17,False,active,CONFIDENTIAL
+SSI-0004,CP-002,Lumen Asset Management (synthetic),broker_dealer,HK,USD,equity,Silverline Depository Services (synthetic),SYNGHKUQXXX,ACCT-86987424,DTC,2026-05-08,2026-07-30,False,active,CONFIDENTIAL
+SSI-0005,CP-002,Lumen Asset Management (synthetic),broker_dealer,HK,USD,bond,Harbour Trust Custody (synthetic),SYNSHKWFXXX,ACCT-41177956,Fedwire,2026-09-23,2026-12-11,False,active,CONFIDENTIAL
+SSI-0006,CP-003,Aster Advisors (synthetic),asset_manager,IN,INR,equity,Tidewater Global Custody (synthetic),SYNWINEXXXX,ACCT-49131284,NSDL,2025-04-02,2026-12-08,False,active,CONFIDENTIAL
+SSI-0007,CP-003,Aster Advisors (synthetic),asset_manager,IN,INR,bond,Silverline Depository Services (synthetic),SYNCINMUXXX,ACCT-34735993,NSDL,2024-04-28,2026-09-26,False,active,CONFIDENTIAL
+SSI-0008,CP-004,Onyx Capital (synthetic),broker_dealer,IN,INR,all,Banyan Custodial Services (synthetic),SYNBINUUXXX,ACCT-27427159,NSDL,2025-09-28,2025-11-23,False,active,CONFIDENTIAL
+SSI-0009,CP-004,Onyx Capital (synthetic),broker_dealer,IN,USD,equity,Custodian One (synthetic),SYNGINNFXXX,ACCT-99894329,DTC,2024-04-07,2026-04-29,False,active,CONFIDENTIAL
+SSI-0010,CP-004,Onyx Capital (synthetic),broker_dealer,IN,USD,bond,Meridian Securities Services (synthetic),SYNKINHAXXX,ACCT-62220180,Fedwire,2025-03-24,2026-04-24,False,active,CONFIDENTIAL
+SSI-0011,CP-005,Ember Securities (synthetic),broker_dealer,GB,GBP,equity,Silverline Depository Services (synthetic),SYNUGBDRXXX,ACCT-69665491,CREST,2024-11-02,2026-10-23,False,active,CONFIDENTIAL
+SSI-0012,CP-005,Ember Securities (synthetic),broker_dealer,GB,GBP,bond,Meridian Securities Services (synthetic),SYNPGBTWXXX,ACCT-17477707,Euroclear,2025-02-05,2026-01-15,True,active,CONFIDENTIAL
+SSI-0013,CP-005,Ember Securities (synthetic),broker_dealer,GB,USD,all,Banyan Custodial Services (synthetic),SYNYGBDDXXX,ACCT-45024160,DTC,2024-07-19,2026-07-24,True,active,CONFIDENTIAL
+SSI-0014,CP-006,Cobalt Markets (synthetic),broker_dealer,IN,INR,all,Meridian Securities Services (synthetic),SYNGINFWXXX,ACCT-94195665,NSDL,2025-08-24,2026-04-30,False,active,CONFIDENTIAL
+SSI-0015,CP-006,Cobalt Markets (synthetic),broker_dealer,IN,USD,equity,Harbour Trust Custody (synthetic),SYNPINUFXXX,ACCT-91166447,DTC,2023-11-03,2026-04-04,False,active,CONFIDENTIAL
+SSI-0016,CP-006,Cobalt Markets (synthetic),broker_dealer,IN,USD,bond,Tidewater Global Custody (synthetic),SYNLINAZXXX,ACCT-67196386,Fedwire,2024-08-11,2026-04-01,True,active,CONFIDENTIAL
+SSI-0017,CP-007,Cobalt Investments (synthetic),asset_manager,HK,HKD,equity,Silverline Depository Services (synthetic),SYNDHKSCXXX,ACCT-16919119,CCASS,2026-08-26,2026-11-19,False,active,CONFIDENTIAL
+SSI-0018,CP-007,Cobalt Investments (synthetic),asset_manager,HK,HKD,bond,Custodian One (synthetic),SYNPHKGNXXX,ACCT-65818999,Euroclear,2025-09-01,2026-05-05,False,active,CONFIDENTIAL
+SSI-0019,CP-007,Cobalt Investments (synthetic),asset_manager,HK,USD,all,Northgate Custody (synthetic),SYNPHKEJXXX,ACCT-72709228,DTC,2025-12-11,2026-04-05,False,active,CONFIDENTIAL
+SSI-0020,CP-008,Juniper Markets (synthetic),broker_dealer,IN,INR,equity,Keystone Settlement Bank (synthetic),SYNLINEWXXX,ACCT-88681379,NSDL,2024-10-20,2026-11-06,False,active,CONFIDENTIAL
+SSI-0021,CP-008,Juniper Markets (synthetic),broker_dealer,IN,INR,bond,Harbour Trust Custody (synthetic),SYNVINDSXXX,ACCT-61174488,NSDL,2024-06-17,2026-07-26,True,active,CONFIDENTIAL
+SSI-0022,CP-008,Juniper Markets (synthetic),broker_dealer,IN,USD,all,Harbour Trust Custody (synthetic),SYNYINGMXXX,ACCT-14977499,DTC,2023-12-24,2026-03-27,False,active,CONFIDENTIAL
+SSI-0023,CP-009,Quartz Capital (synthetic),broker_dealer,SG,SGD,equity,Keystone Settlement Bank (synthetic),SYNASGJEXXX,ACCT-81152497,CDP,2024-09-07,2026-12-02,False,active,CONFIDENTIAL
+SSI-0024,CP-009,Quartz Capital (synthetic),broker_dealer,SG,SGD,bond,Keystone Settlement Bank (synthetic),SYNNSGJYXXX,ACCT-94873128,Euroclear,2025-05-21,2026-11-14,False,active,CONFIDENTIAL
+SSI-0025,CP-009,Quartz Capital (synthetic),broker_dealer,SG,USD,all,Tidewater Global Custody (synthetic),SYNKSGXNXXX,ACCT-97537878,DTC,2024-11-07,2026-04-05,False,active,CONFIDENTIAL
+SSI-0026,CP-010,Granite Advisors (synthetic),bank,SG,SGD,all,Harbour Trust Custody (synthetic),SYNPSGPVXXX,ACCT-53260987,CDP,2025-11-02,2026-02-25,False,active,CONFIDENTIAL
+SSI-0027,CP-010,Granite Advisors (synthetic),bank,SG,USD,equity,Meridian Securities Services (synthetic),SYNTSGVNXXX,ACCT-11127015,DTC,2024-07-26,2026-01-02,False,active,CONFIDENTIAL
+SSI-0028,CP-010,Granite Advisors (synthetic),bank,SG,USD,bond,Custodian One (synthetic),SYNASGHAXXX,ACCT-45319343,Fedwire,2025-07-09,2026-07-19,False,active,CONFIDENTIAL
+SSI-0029,CP-011,Cobalt Advisors (synthetic),broker_dealer,IN,INR,all,Banyan Custodial Services (synthetic),SYNZINEUXXX,ACCT-98158401,NSDL,2025-01-07,2025-12-30,True,active,CONFIDENTIAL
+SSI-0030,CP-011,Cobalt Advisors (synthetic),broker_dealer,IN,USD,all,Northgate Custody (synthetic),SYNKINZKXXX,ACCT-34388080,DTC,2023-11-13,2026-02-27,False,active,CONFIDENTIAL
+SSI-0031,CP-012,Cobalt Securities (synthetic),broker_dealer,IN,INR,equity,Banyan Custodial Services (synthetic),SYNTINJTXXX,ACCT-43296965,NSDL,2025-06-27,2026-10-03,False,active,CONFIDENTIAL
+SSI-0032,CP-012,Cobalt Securities (synthetic),broker_dealer,IN,INR,bond,Harbour Trust Custody (synthetic),SYNLINEMXXX,ACCT-79888825,NSDL,2025-09-20,2026-12-08,False,active,CONFIDENTIAL
+SSI-0033,CP-012,Cobalt Securities (synthetic),broker_dealer,IN,USD,equity,Harbour Trust Custody (synthetic),SYNAINSFXXX,ACCT-89358537,DTC,2025-04-17,2026-08-09,False,active,CONFIDENTIAL
+SSI-0034,CP-012,Cobalt Securities (synthetic),broker_dealer,IN,USD,bond,Tidewater Global Custody (synthetic),SYNKINVAXXX,ACCT-65000940,Fedwire,2025-01-19,2026-09-20,False,active,CONFIDENTIAL
+SSI-0035,CP-013,Quartz Markets (synthetic),broker_dealer,IN,INR,all,Keystone Settlement Bank (synthetic),SYNWINRDXXX,ACCT-17913378,NSDL,2026-05-10,2026-06-19,False,active,CONFIDENTIAL
+SSI-0036,CP-013,Quartz Markets (synthetic),broker_dealer,IN,USD,all,Silverline Depository Services (synthetic),SYNZINPNXXX,ACCT-77722320,DTC,2025-06-23,2026-08-29,False,active,CONFIDENTIAL
+SSI-0037,CP-014,Summit Partners (synthetic),asset_manager,GB,GBP,all,Tidewater Global Custody (synthetic),SYNTGBQRXXX,ACCT-47762609,CREST,2026-01-05,2026-03-22,False,active,CONFIDENTIAL
+SSI-0038,CP-014,Summit Partners (synthetic),asset_manager,GB,USD,all,Silverline Depository Services (synthetic),SYNNGBWSXXX,ACCT-12970526,DTC,2024-12-30,2026-11-23,False,active,CONFIDENTIAL
+SSI-0039,CP-015,Riverside Partners (synthetic),custodian,US,USD,all,Silverline Depository Services (synthetic),SYNPUSBMXXX,ACCT-60430842,DTC,2024-11-03,2026-06-29,False,active,CONFIDENTIAL
+SSI-0040,CP-016,Summit Securities (synthetic),broker_dealer,US,USD,all,Custodian One (synthetic),SYNUUSTJXXX,ACCT-49157219,DTC,2025-09-26,2026-05-16,False,active,CONFIDENTIAL
+SSI-0041,CP-017,Indigo Capital (synthetic),asset_manager,SG,SGD,all,Tidewater Global Custody (synthetic),SYNXSGERXXX,ACCT-46487272,CDP,2026-05-29,2026-09-02,False,active,CONFIDENTIAL
+SSI-0042,CP-018,Onyx Securities (synthetic),asset_manager,US,USD,all,Northgate Custody (synthetic),SYNQUSKCXXX,ACCT-83327240,DTC,2025-12-20,2026-10-28,False,active,CONFIDENTIAL
+SSI-0043,CP-019,Kestrel Markets (synthetic),bank,HK,HKD,equity,Harbour Trust Custody (synthetic),SYNTHKTSXXX,ACCT-51759594,CCASS,2024-10-15,2026-02-20,False,active,CONFIDENTIAL
+SSI-0044,CP-019,Kestrel Markets (synthetic),bank,HK,HKD,bond,Meridian Securities Services (synthetic),SYNJHKXBXXX,ACCT-37851765,Euroclear,2026-01-10,2026-03-26,False,active,CONFIDENTIAL
+SSI-0045,CP-019,Kestrel Markets (synthetic),bank,HK,USD,equity,Custodian One (synthetic),SYNBHKCJXXX,ACCT-74107394,DTC,2025-12-11,2026-01-26,False,active,CONFIDENTIAL
+SSI-0046,CP-019,Kestrel Markets (synthetic),bank,HK,USD,bond,Silverline Depository Services (synthetic),SYNYHKRHXXX,ACCT-76809895,Fedwire,2026-06-12,2026-12-02,False,active,CONFIDENTIAL
+SSI-0047,CP-020,Birch Securities (synthetic),custodian,GB,GBP,all,Meridian Securities Services (synthetic),SYNDGBZBXXX,ACCT-99354697,CREST,2025-12-27,2026-11-07,False,active,CONFIDENTIAL
+SSI-0048,CP-020,Birch Securities (synthetic),custodian,GB,USD,all,Banyan Custodial Services (synthetic),SYNAGBDHXXX,ACCT-84049740,DTC,2024-07-20,2026-09-01,False,active,CONFIDENTIAL
+SSI-0049,CP-021,Falcon Advisors (synthetic),bank,IN,INR,all,Northgate Custody (synthetic),SYNRINHLXXX,ACCT-62366442,NSDL,2026-04-04,2026-10-09,False,active,CONFIDENTIAL
+SSI-0050,CP-022,Harbor Partners (synthetic),broker_dealer,US,USD,equity,Northgate Custody (synthetic),SYNXUSUEXXX,ACCT-79135825,DTC,2025-04-29,2026-09-11,False,active,CONFIDENTIAL
+SSI-0051,CP-022,Harbor Partners (synthetic),broker_dealer,US,USD,bond,Northgate Custody (synthetic),SYNVUSNMXXX,ACCT-86365950,Fedwire,2026-01-18,2026-04-24,False,active,CONFIDENTIAL
+SSI-0052,CP-023,Birch Markets (synthetic),broker_dealer,US,USD,all,Northgate Custody (synthetic),SYNWUSVWXXX,ACCT-55391328,DTC,2024-09-18,2026-07-15,False,active,CONFIDENTIAL
+SSI-0053,CP-024,Cobalt Bank (synthetic),asset_manager,GB,GBP,all,Tidewater Global Custody (synthetic),SYNRGBCNXXX,ACCT-42295611,CREST,2025-10-18,2026-04-26,False,active,CONFIDENTIAL
+SSI-0054,CP-024,Cobalt Bank (synthetic),asset_manager,GB,USD,equity,Silverline Depository Services (synthetic),SYNXGBFMXXX,ACCT-84806616,DTC,2024-09-01,2026-02-18,False,active,CONFIDENTIAL
+SSI-0055,CP-024,Cobalt Bank (synthetic),asset_manager,GB,USD,bond,Meridian Securities Services (synthetic),SYNDGBBDXXX,ACCT-24352228,Fedwire,2026-03-25,2026-11-16,False,active,CONFIDENTIAL
+SSI-0056,CP-025,Delta Markets (synthetic),broker_dealer,US,USD,all,Meridian Securities Services (synthetic),SYNZUSETXXX,ACCT-11574844,DTC,2024-08-28,2026-05-14,False,active,CONFIDENTIAL
+SSI-0057,CP-026,Juniper Capital (synthetic),asset_manager,IN,INR,all,Silverline Depository Services (synthetic),SYNCINZSXXX,ACCT-40162712,NSDL,2026-04-10,2026-06-24,False,active,CONFIDENTIAL
+SSI-0058,CP-026,Juniper Capital (synthetic),asset_manager,IN,USD,all,Silverline Depository Services (synthetic),SYNKINWFXXX,ACCT-19372571,DTC,2025-02-14,2026-03-29,False,active,CONFIDENTIAL
+SSI-0059,CP-027,Lumen Securities (synthetic),bank,US,USD,equity,Custodian One (synthetic),SYNRUSZRXXX,ACCT-46540468,DTC,2025-12-05,2026-07-27,False,active,CONFIDENTIAL
+SSI-0060,CP-027,Lumen Securities (synthetic),bank,US,USD,bond,Custodian One (synthetic),SYNEUSKXXXX,ACCT-18302620,Fedwire,2025-03-03,2026-04-26,False,active,CONFIDENTIAL
+SSI-0061,CP-028,Riverside Bank (synthetic),asset_manager,SG,SGD,equity,Silverline Depository Services (synthetic),SYNPSGFAXXX,ACCT-89523807,CDP,2025-12-16,2026-03-24,False,active,CONFIDENTIAL
+SSI-0062,CP-028,Riverside Bank (synthetic),asset_manager,SG,SGD,bond,Keystone Settlement Bank (synthetic),SYNYSGNPXXX,ACCT-89085607,Euroclear,2026-01-17,2026-09-17,False,active,CONFIDENTIAL
+SSI-0063,CP-028,Riverside Bank (synthetic),asset_manager,SG,USD,equity,Tidewater Global Custody (synthetic),SYNDSGFEXXX,ACCT-28779861,DTC,2024-12-02,2026-12-16,False,active,CONFIDENTIAL
+SSI-0064,CP-028,Riverside Bank (synthetic),asset_manager,SG,USD,bond,Meridian Securities Services (synthetic),SYNASGRMXXX,ACCT-79239805,Fedwire,2024-12-23,2026-05-29,False,active,CONFIDENTIAL
+SSI-0065,CP-029,Nimbus Bank (synthetic),bank,US,USD,all,Custodian One (synthetic),SYNTUSJQXXX,ACCT-29889508,DTC,2026-03-16,2026-10-30,False,active,CONFIDENTIAL
+SSI-0066,CP-030,Pinnacle Securities (synthetic),bank,IN,INR,all,Banyan Custodial Services (synthetic),SYNPINGEXXX,ACCT-37912318,NSDL,2024-03-20,2025-12-03,False,active,CONFIDENTIAL
+SSI-0067,CP-031,Birch Asset Management (synthetic),asset_manager,IN,INR,all,Silverline Depository Services (synthetic),SYNDINANXXX,ACCT-89502035,NSDL,2024-12-04,2025-11-28,False,active,CONFIDENTIAL
+SSI-0068,CP-031,Birch Asset Management (synthetic),asset_manager,IN,USD,all,Tidewater Global Custody (synthetic),SYNDINGLXXX,ACCT-68004984,DTC,2025-12-07,2026-05-20,False,active,CONFIDENTIAL
+SSI-0069,CP-032,Ember Advisors (synthetic),asset_manager,IN,INR,all,Tidewater Global Custody (synthetic),SYNSINSFXXX,ACCT-14106023,NSDL,2023-12-25,2025-12-20,False,active,CONFIDENTIAL
+SSI-0070,CP-033,Juniper Asset Management (synthetic),bank,IN,INR,all,Northgate Custody (synthetic),SYNAINDHXXX,ACCT-69722115,NSDL,2024-05-31,2026-10-20,False,active,CONFIDENTIAL
+SSI-0071,CP-034,Indigo Advisors (synthetic),broker_dealer,SG,SGD,all,Harbour Trust Custody (synthetic),SYNLSGBSXXX,ACCT-60890917,CDP,2025-03-03,2026-11-22,False,active,CONFIDENTIAL
+SSI-0072,CP-034,Indigo Advisors (synthetic),broker_dealer,SG,USD,all,Harbour Trust Custody (synthetic),SYNGSGLVXXX,ACCT-80625794,DTC,2023-12-12,2026-05-12,False,active,CONFIDENTIAL
+SSI-0073,CP-035,Onyx Markets (synthetic),broker_dealer,IN,INR,all,Silverline Depository Services (synthetic),SYNDINHJXXX,ACCT-19678946,NSDL,2023-10-16,2026-01-17,False,active,CONFIDENTIAL
+SSI-0074,CP-036,Summit Investments (synthetic),broker_dealer,US,USD,equity,Harbour Trust Custody (synthetic),SYNSUSGBXXX,ACCT-10586687,DTC,2024-12-11,2026-03-15,True,active,CONFIDENTIAL
+SSI-0075,CP-036,Summit Investments (synthetic),broker_dealer,US,USD,bond,Harbour Trust Custody (synthetic),SYNUUSKYXXX,ACCT-59926456,Fedwire,2026-05-29,2026-10-04,False,active,CONFIDENTIAL
+SSI-0076,CP-037,Onyx Asset Management (synthetic),bank,IN,INR,all,Keystone Settlement Bank (synthetic),SYNSINWGXXX,ACCT-23299511,NSDL,2024-11-14,2026-11-20,False,active,CONFIDENTIAL
+SSI-0077,CP-038,Pinnacle Capital (synthetic),bank,GB,GBP,all,Keystone Settlement Bank (synthetic),SYNLGBYDXXX,ACCT-75823528,CREST,2023-09-09,2025-12-21,True,active,CONFIDENTIAL
+SSI-0078,CP-039,Nimbus Partners (synthetic),broker_dealer,US,USD,all,Harbour Trust Custody (synthetic),SYNWUSKDXXX,ACCT-40054827,DTC,2025-04-18,2026-10-12,False,active,CONFIDENTIAL
+SSI-0079,CP-040,Ember Capital (synthetic),broker_dealer,HK,HKD,equity,Tidewater Global Custody (synthetic),SYNTHKFJXXX,ACCT-55773098,CCASS,2025-01-28,2026-04-03,False,active,CONFIDENTIAL
+SSI-0080,CP-040,Ember Capital (synthetic),broker_dealer,HK,HKD,bond,Tidewater Global Custody (synthetic),SYNZHKKPXXX,ACCT-97542677,Euroclear,2024-05-18,2025-11-23,True,active,CONFIDENTIAL
+SSI-0081,CP-041,Granite Capital (synthetic),broker_dealer,US,USD,all,Harbour Trust Custody (synthetic),SYNVUSZLXXX,ACCT-61585545,DTC,2025-05-15,2026-09-27,False,active,CONFIDENTIAL
+SSI-0082,CP-042,Delta Bank (synthetic),broker_dealer,DE,EUR,equity,Banyan Custodial Services (synthetic),SYNBDESBXXX,ACCT-37438012,Clearstream,2025-05-18,2025-12-15,False,active,CONFIDENTIAL
+SSI-0083,CP-042,Delta Bank (synthetic),broker_dealer,DE,EUR,bond,Harbour Trust Custody (synthetic),SYNPDEGBXXX,ACCT-69619030,Euroclear,2024-12-08,2026-03-14,False,active,CONFIDENTIAL
+SSI-0084,CP-042,Delta Bank (synthetic),broker_dealer,DE,USD,all,Banyan Custodial Services (synthetic),SYNYDEBFXXX,ACCT-22868829,DTC,2025-10-22,2026-09-06,False,active,CONFIDENTIAL
+SSI-0085,CP-043,Delta Partners (synthetic),broker_dealer,US,USD,all,Tidewater Global Custody (synthetic),SYNFUSCRXXX,ACCT-68800745,DTC,2026-07-02,2026-08-23,False,active,CONFIDENTIAL
+SSI-0086,CP-044,Riverside Asset Management (synthetic),asset_manager,SG,SGD,all,Keystone Settlement Bank (synthetic),SYNASGUBXXX,ACCT-90318466,CDP,2024-06-20,2026-03-03,False,active,CONFIDENTIAL
+SSI-0087,CP-045,Maple Markets (synthetic),broker_dealer,US,USD,equity,Northgate Custody (synthetic),SYNXUSHHXXX,ACCT-76628708,DTC,2025-09-22,2026-06-07,False,active,CONFIDENTIAL
+SSI-0088,CP-045,Maple Markets (synthetic),broker_dealer,US,USD,bond,Tidewater Global Custody (synthetic),SYNKUSSCXXX,ACCT-14868254,Fedwire,2023-11-18,2025-12-14,True,active,CONFIDENTIAL
+SSI-0089,CP-046,Aster Securities (synthetic),bank,GB,GBP,equity,Keystone Settlement Bank (synthetic),SYNLGBFXXXX,ACCT-45839996,CREST,2025-04-19,2026-01-21,False,active,CONFIDENTIAL
+SSI-0090,CP-046,Aster Securities (synthetic),bank,GB,GBP,bond,Northgate Custody (synthetic),SYNRGBMWXXX,ACCT-76238741,Euroclear,2024-12-27,2026-09-10,False,active,CONFIDENTIAL
+SSI-0091,CP-046,Aster Securities (synthetic),bank,GB,USD,all,Meridian Securities Services (synthetic),SYNRGBQWXXX,ACCT-89416590,DTC,2024-06-15,2026-01-20,True,active,CONFIDENTIAL
+SSI-0092,CP-047,Quartz Securities (synthetic),asset_manager,SG,SGD,all,Silverline Depository Services (synthetic),SYNHSGEMXXX,ACCT-32735626,CDP,2025-04-30,2026-01-05,False,active,CONFIDENTIAL
+SSI-0093,CP-048,Summit Bank (synthetic),broker_dealer,IN,INR,equity,Tidewater Global Custody (synthetic),SYNZINPPXXX,ACCT-16728231,NSDL,2024-10-24,2025-11-24,False,active,CONFIDENTIAL
+SSI-0094,CP-048,Summit Bank (synthetic),broker_dealer,IN,INR,bond,Meridian Securities Services (synthetic),SYNWINHQXXX,ACCT-12593544,NSDL,2024-12-08,2026-06-07,False,active,CONFIDENTIAL
+SSI-0095,CP-049,Nimbus Securities (synthetic),broker_dealer,SG,SGD,equity,Northgate Custody (synthetic),SYNHSGHZXXX,ACCT-16569823,CDP,2024-08-31,2026-07-31,True,active,CONFIDENTIAL
+SSI-0096,CP-049,Nimbus Securities (synthetic),broker_dealer,SG,SGD,bond,Harbour Trust Custody (synthetic),SYNRSGKLXXX,ACCT-64063415,Euroclear,2026-09-18,2026-10-18,True,active,CONFIDENTIAL
+SSI-0097,CP-049,Nimbus Securities (synthetic),broker_dealer,SG,USD,all,Custodian One (synthetic),SYNPSGAHXXX,ACCT-29695190,DTC,2026-07-08,2026-10-20,False,active,CONFIDENTIAL
+SSI-0098,CP-050,Cobalt Asset Management (synthetic),bank,IN,INR,all,Meridian Securities Services (synthetic),SYNEINRZXXX,ACCT-13979387,NSDL,2025-07-29,2026-07-26,False,active,CONFIDENTIAL
+SSI-0099,CP-050,Cobalt Asset Management (synthetic),bank,IN,USD,all,Custodian One (synthetic),SYNEINZKXXX,ACCT-95748384,DTC,2026-03-12,2026-11-11,False,active,CONFIDENTIAL
+SSI-0100,CP-051,Summit Advisors (synthetic),broker_dealer,SG,SGD,all,Northgate Custody (synthetic),SYNZSGSJXXX,ACCT-48700580,CDP,2025-02-15,2026-10-30,False,active,CONFIDENTIAL
+SSI-0101,CP-052,Maple Securities (synthetic),broker_dealer,US,USD,equity,Keystone Settlement Bank (synthetic),SYNHUSGSXXX,ACCT-36099078,DTC,2025-05-30,2026-10-18,False,active,CONFIDENTIAL
+SSI-0102,CP-052,Maple Securities (synthetic),broker_dealer,US,USD,bond,Tidewater Global Custody (synthetic),SYNSUSEYXXX,ACCT-20953787,Fedwire,2024-03-15,2026-08-21,False,active,CONFIDENTIAL
+SSI-0103,CP-053,Aster Bank (synthetic),bank,US,USD,equity,Northgate Custody (synthetic),SYNUUSDLXXX,ACCT-85310969,DTC,2025-07-18,2026-03-20,True,active,CONFIDENTIAL
+SSI-0104,CP-053,Aster Bank (synthetic),bank,US,USD,bond,Banyan Custodial Services (synthetic),SYNXUSUAXXX,ACCT-16709580,Fedwire,2025-10-24,2026-11-05,False,active,CONFIDENTIAL
+SSI-0105,CP-054,Maple Bank (synthetic),bank,IN,INR,equity,Northgate Custody (synthetic),SYNLINDMXXX,ACCT-29568381,NSDL,2025-04-16,2026-05-22,True,active,CONFIDENTIAL
+SSI-0106,CP-054,Maple Bank (synthetic),bank,IN,INR,bond,Harbour Trust Custody (synthetic),SYNYINUDXXX,ACCT-21585114,NSDL,2024-04-25,2026-02-24,False,active,CONFIDENTIAL
+SSI-0107,CP-054,Maple Bank (synthetic),bank,IN,USD,all,Harbour Trust Custody (synthetic),SYNWINWXXXX,ACCT-27899983,DTC,2026-02-23,2026-04-14,False,active,CONFIDENTIAL
+SSI-0108,CP-055,Indigo Securities (synthetic),broker_dealer,IN,INR,equity,Custodian One (synthetic),SYNWINXUXXX,ACCT-83702265,NSDL,2025-02-15,2026-01-03,False,active,CONFIDENTIAL
+SSI-0109,CP-055,Indigo Securities (synthetic),broker_dealer,IN,INR,bond,Banyan Custodial Services (synthetic),SYNLINJVXXX,ACCT-37487168,NSDL,2024-04-19,2026-07-27,False,active,CONFIDENTIAL
+SSI-0110,CP-055,Indigo Securities (synthetic),broker_dealer,IN,USD,all,Custodian One (synthetic),SYNHINTAXXX,ACCT-80133556,DTC,2025-05-12,2026-03-12,False,active,CONFIDENTIAL
+SSI-0111,CP-056,Quartz Partners (synthetic),asset_manager,US,USD,all,Tidewater Global Custody (synthetic),SYNJUSYEXXX,ACCT-72540160,DTC,2025-10-16,2026-03-18,False,active,CONFIDENTIAL
+SSI-0112,CP-057,Harbor Securities (synthetic),broker_dealer,IN,INR,all,Custodian One (synthetic),SYNPINPNXXX,ACCT-55375619,NSDL,2025-06-13,2026-03-13,False,active,CONFIDENTIAL
+SSI-0113,CP-058,Juniper Advisors (synthetic),broker_dealer,US,USD,equity,Banyan Custodial Services (synthetic),SYNKUSNBXXX,ACCT-18019583,DTC,2024-03-10,2026-06-07,False,active,CONFIDENTIAL
+SSI-0114,CP-058,Juniper Advisors (synthetic),broker_dealer,US,USD,bond,Northgate Custody (synthetic),SYNGUSGKXXX,ACCT-94386995,Fedwire,2026-04-19,2026-07-30,False,active,CONFIDENTIAL
+SSI-0115,CP-059,Pinnacle Partners (synthetic),asset_manager,IN,INR,equity,Northgate Custody (synthetic),SYNGINJYXXX,ACCT-36248861,NSDL,2024-05-15,2026-07-08,False,active,CONFIDENTIAL
+SSI-0116,CP-059,Pinnacle Partners (synthetic),asset_manager,IN,INR,bond,Tidewater Global Custody (synthetic),SYNPINEVXXX,ACCT-90127881,NSDL,2025-06-17,2026-08-22,False,active,CONFIDENTIAL
+SSI-0117,CP-059,Pinnacle Partners (synthetic),asset_manager,IN,USD,equity,Meridian Securities Services (synthetic),SYNDINHWXXX,ACCT-37322185,DTC,2025-07-02,2026-08-12,False,active,CONFIDENTIAL
+SSI-0118,CP-059,Pinnacle Partners (synthetic),asset_manager,IN,USD,bond,Silverline Depository Services (synthetic),SYNLINZRXXX,ACCT-28241213,Fedwire,2026-04-14,2026-10-24,False,active,CONFIDENTIAL
+SSI-0119,CP-060,Pinnacle Investments (synthetic),asset_manager,IN,INR,equity,Harbour Trust Custody (synthetic),SYNUINTUXXX,ACCT-10004204,NSDL,2024-03-06,2026-05-27,False,active,CONFIDENTIAL
+SSI-0120,CP-060,Pinnacle Investments (synthetic),asset_manager,IN,INR,bond,Silverline Depository Services (synthetic),SYNSINZUXXX,ACCT-67339593,NSDL,2025-03-09,2026-03-03,False,active,CONFIDENTIAL
+SSI-0121,CP-060,Pinnacle Investments (synthetic),asset_manager,IN,USD,all,Silverline Depository Services (synthetic),SYNWINMKXXX,ACCT-56395892,DTC,2025-08-17,2026-04-30,False,active,CONFIDENTIAL
+SSI-0122,CP-061,Granite Securities (synthetic),custodian,IN,INR,all,Keystone Settlement Bank (synthetic),SYNJINCRXXX,ACCT-56283676,NSDL,2024-04-21,2025-11-29,False,active,CONFIDENTIAL
+SSI-0123,CP-061,Granite Securities (synthetic),custodian,IN,USD,equity,Northgate Custody (synthetic),SYNXINBRXXX,ACCT-74836078,DTC,2023-11-17,2026-02-25,False,active,CONFIDENTIAL
+SSI-0124,CP-061,Granite Securities (synthetic),custodian,IN,USD,bond,Tidewater Global Custody (synthetic),SYNPINLMXXX,ACCT-67228657,Fedwire,2026-02-03,2026-05-14,False,active,CONFIDENTIAL
+SSI-0125,CP-062,Pinnacle Markets (synthetic),bank,GB,GBP,equity,Northgate Custody (synthetic),SYNWGBPNXXX,ACCT-87108486,CREST,2024-06-07,2026-08-13,True,active,CONFIDENTIAL
+SSI-0126,CP-062,Pinnacle Markets (synthetic),bank,GB,GBP,bond,Harbour Trust Custody (synthetic),SYNKGBTLXXX,ACCT-84756698,Euroclear,2025-05-23,2026-05-02,False,active,CONFIDENTIAL
+SSI-0127,CP-062,Pinnacle Markets (synthetic),bank,GB,USD,all,Northgate Custody (synthetic),SYNKGBQUXXX,ACCT-85356729,DTC,2025-12-22,2026-11-27,True,active,CONFIDENTIAL
+SSI-0128,CP-063,Delta Capital (synthetic),asset_manager,US,USD,equity,Silverline Depository Services (synthetic),SYNZUSKUXXX,ACCT-80201908,DTC,2025-04-04,2026-05-19,False,active,CONFIDENTIAL
+SSI-0129,CP-063,Delta Capital (synthetic),asset_manager,US,USD,bond,Northgate Custody (synthetic),SYNTUSCJXXX,ACCT-65743224,Fedwire,2025-02-07,2026-03-07,False,active,CONFIDENTIAL
+SSI-0130,CP-064,Harbor Investments (synthetic),asset_manager,IN,INR,all,Meridian Securities Services (synthetic),SYNPINBYXXX,ACCT-15488837,NSDL,2023-12-08,2026-01-18,False,active,CONFIDENTIAL
+SSI-0131,CP-065,Juniper Securities (synthetic),bank,IN,INR,all,Tidewater Global Custody (synthetic),SYNAINCUXXX,ACCT-95516319,NSDL,2025-08-18,2026-09-20,False,active,CONFIDENTIAL
+SSI-0132,CP-065,Juniper Securities (synthetic),bank,IN,USD,all,Meridian Securities Services (synthetic),SYNWINCQXXX,ACCT-65257727,DTC,2025-08-28,2026-05-05,False,active,CONFIDENTIAL
+SSI-0133,CP-066,Maple Asset Management (synthetic),broker_dealer,HK,HKD,all,Banyan Custodial Services (synthetic),SYNTHKKSXXX,ACCT-23697756,CCASS,2025-04-17,2026-06-04,False,active,CONFIDENTIAL
+SSI-0134,CP-066,Maple Asset Management (synthetic),broker_dealer,HK,USD,all,Banyan Custodial Services (synthetic),SYNRHKEMXXX,ACCT-86823152,DTC,2025-03-10,2025-12-10,False,active,CONFIDENTIAL
+SSI-0135,CP-067,Juniper Investments (synthetic),broker_dealer,IN,INR,all,Custodian One (synthetic),SYNRINWCXXX,ACCT-87360263,NSDL,2026-04-27,2026-11-13,False,active,CONFIDENTIAL
+SSI-0136,CP-067,Juniper Investments (synthetic),broker_dealer,IN,USD,all,Custodian One (synthetic),SYNQINEFXXX,ACCT-85226063,DTC,2025-05-19,2026-10-06,True,active,CONFIDENTIAL
+SSI-0137,CP-068,Lumen Capital (synthetic),asset_manager,US,USD,all,Banyan Custodial Services (synthetic),SYNGUSPYXXX,ACCT-63949537,DTC,2026-05-07,2026-10-10,False,active,CONFIDENTIAL
+SSI-0138,CP-069,Kestrel Partners (synthetic),asset_manager,US,USD,all,Keystone Settlement Bank (synthetic),SYNRUSVXXXX,ACCT-79752150,DTC,2024-08-29,2026-09-09,False,active,CONFIDENTIAL
+SSI-0139,CP-070,Juniper Partners (synthetic),broker_dealer,SG,SGD,equity,Keystone Settlement Bank (synthetic),SYNXSGHGXXX,ACCT-14970423,CDP,2026-01-22,2026-10-02,True,active,CONFIDENTIAL
+SSI-0140,CP-070,Juniper Partners (synthetic),broker_dealer,SG,SGD,bond,Silverline Depository Services (synthetic),SYNMSGEUXXX,ACCT-34814223,Euroclear,2024-10-13,2026-08-11,False,active,CONFIDENTIAL
+SSI-0141,CP-071,Ember Bank (synthetic),broker_dealer,IN,INR,all,Banyan Custodial Services (synthetic),SYNJINASXXX,ACCT-24100871,NSDL,2025-05-17,2025-11-25,False,active,CONFIDENTIAL
+SSI-0142,CP-072,Delta Advisors (synthetic),bank,IN,INR,all,Banyan Custodial Services (synthetic),SYNVINXPXXX,ACCT-14603685,NSDL,2025-09-16,2026-08-02,False,active,CONFIDENTIAL
+SSI-0143,CP-073,Quartz Advisors (synthetic),bank,IN,INR,all,Meridian Securities Services (synthetic),SYNHINDPXXX,ACCT-33182125,NSDL,2026-07-14,2026-11-04,False,active,CONFIDENTIAL
+SSI-0144,CP-073,Quartz Advisors (synthetic),bank,IN,USD,equity,Northgate Custody (synthetic),SYNUINKWXXX,ACCT-77529262,DTC,2024-05-13,2026-08-14,False,active,CONFIDENTIAL
+SSI-0145,CP-073,Quartz Advisors (synthetic),bank,IN,USD,bond,Harbour Trust Custody (synthetic),SYNPINDBXXX,ACCT-74452559,Fedwire,2024-11-18,2026-09-22,False,active,CONFIDENTIAL
+SSI-0146,CP-074,Falcon Capital (synthetic),broker_dealer,US,USD,all,Northgate Custody (synthetic),SYNYUSQKXXX,ACCT-59443590,DTC,2025-08-24,2025-11-26,False,active,CONFIDENTIAL
+SSI-0147,CP-075,Harbor Markets (synthetic),asset_manager,SG,SGD,all,Harbour Trust Custody (synthetic),SYNCSGFHXXX,ACCT-28498111,CDP,2026-03-25,2026-12-16,True,active,CONFIDENTIAL
+SSI-0148,CP-075,Harbor Markets (synthetic),asset_manager,SG,USD,all,Northgate Custody (synthetic),SYNTSGDQXXX,ACCT-33989698,DTC,2025-04-19,2026-10-07,False,active,CONFIDENTIAL
+SSI-0149,CP-076,Maple Advisors (synthetic),broker_dealer,IN,INR,all,Meridian Securities Services (synthetic),SYNXINCPXXX,ACCT-49544368,NSDL,2024-02-18,2026-07-20,False,active,CONFIDENTIAL
+SSI-0150,CP-076,Maple Advisors (synthetic),broker_dealer,IN,USD,all,Harbour Trust Custody (synthetic),SYNRINWRXXX,ACCT-20738921,DTC,2025-05-23,2026-01-05,False,active,CONFIDENTIAL
+SSI-0151,CP-077,Harbor Capital (synthetic),broker_dealer,IN,INR,all,Keystone Settlement Bank (synthetic),SYNBINKKXXX,ACCT-57889484,NSDL,2024-09-04,2025-12-30,False,active,CONFIDENTIAL
+SSI-0152,CP-078,Lumen Bank (synthetic),custodian,IN,INR,all,Keystone Settlement Bank (synthetic),SYNNINREXXX,ACCT-24975172,NSDL,2025-10-01,2025-12-11,False,active,CONFIDENTIAL
+SSI-0153,CP-079,Kestrel Securities (synthetic),bank,DE,EUR,equity,Northgate Custody (synthetic),SYNRDEBUXXX,ACCT-59169274,Clearstream,2025-11-05,2026-06-30,False,active,CONFIDENTIAL
+SSI-0154,CP-079,Kestrel Securities (synthetic),bank,DE,EUR,bond,Meridian Securities Services (synthetic),SYNADEWMXXX,ACCT-10755077,Euroclear,2025-05-19,2025-12-08,False,active,CONFIDENTIAL
+SSI-0155,CP-080,Quartz Asset Management (synthetic),custodian,IN,INR,equity,Tidewater Global Custody (synthetic),SYNRINFCXXX,ACCT-98038819,NSDL,2024-08-08,2026-11-01,False,active,CONFIDENTIAL
+SSI-0156,CP-080,Quartz Asset Management (synthetic),custodian,IN,INR,bond,Tidewater Global Custody (synthetic),SYNEINPBXXX,ACCT-36571254,NSDL,2025-11-01,2026-05-07,True,active,CONFIDENTIAL
+SSI-0157,CP-081,Aster Markets (synthetic),broker_dealer,SG,SGD,equity,Custodian One (synthetic),SYNKSGNNXXX,ACCT-97896977,CDP,2025-01-09,2026-05-29,False,active,CONFIDENTIAL
+SSI-0158,CP-081,Aster Markets (synthetic),broker_dealer,SG,SGD,bond,Keystone Settlement Bank (synthetic),SYNYSGBGXXX,ACCT-45291342,Euroclear,2025-06-18,2026-03-01,False,active,CONFIDENTIAL
+SSI-0159,CP-081,Aster Markets (synthetic),broker_dealer,SG,USD,all,Silverline Depository Services (synthetic),SYNCSGPTXXX,ACCT-23469467,DTC,2024-11-05,2025-12-20,False,active,CONFIDENTIAL
+SSI-0160,CP-082,Kestrel Advisors (synthetic),broker_dealer,IN,INR,all,Custodian One (synthetic),SYNTINJRXXX,ACCT-11239378,NSDL,2024-03-14,2026-03-19,False,active,CONFIDENTIAL
+SSI-0161,CP-082,Kestrel Advisors (synthetic),broker_dealer,IN,USD,equity,Harbour Trust Custody (synthetic),SYNNINKNXXX,ACCT-97271848,DTC,2025-05-11,2026-09-08,False,active,CONFIDENTIAL
+SSI-0162,CP-082,Kestrel Advisors (synthetic),broker_dealer,IN,USD,bond,Custodian One (synthetic),SYNMINAJXXX,ACCT-68706988,Fedwire,2024-07-20,2025-11-22,False,active,CONFIDENTIAL
+SSI-0163,CP-083,Pinnacle Asset Management (synthetic),asset_manager,IN,INR,all,Custodian One (synthetic),SYNKINZWXXX,ACCT-42176391,NSDL,2025-08-09,2026-10-01,False,active,CONFIDENTIAL
+SSI-0164,CP-083,Pinnacle Asset Management (synthetic),asset_manager,IN,USD,equity,Keystone Settlement Bank (synthetic),SYNAINWRXXX,ACCT-54831947,DTC,2023-10-24,2025-12-31,False,active,CONFIDENTIAL
+SSI-0165,CP-083,Pinnacle Asset Management (synthetic),asset_manager,IN,USD,bond,Banyan Custodial Services (synthetic),SYNGINAPXXX,ACCT-62358664,Fedwire,2026-07-01,2026-09-26,False,active,CONFIDENTIAL
+SSI-0166,CP-084,Aster Capital (synthetic),bank,IN,INR,all,Northgate Custody (synthetic),SYNLINZYXXX,ACCT-10807215,NSDL,2025-04-28,2026-04-13,False,active,CONFIDENTIAL
+SSI-0167,CP-084,Aster Capital (synthetic),bank,IN,USD,all,Tidewater Global Custody (synthetic),SYNZINDJXXX,ACCT-73659431,DTC,2024-03-19,2026-02-16,True,active,CONFIDENTIAL
+SSI-0168,CP-085,Riverside Markets (synthetic),broker_dealer,IN,INR,all,Custodian One (synthetic),SYNUINAQXXX,ACCT-67792481,NSDL,2026-01-18,2026-06-12,False,active,CONFIDENTIAL
+SSI-0169,CP-086,Aster Partners (synthetic),asset_manager,US,USD,all,Meridian Securities Services (synthetic),SYNZUSGVXXX,ACCT-36795892,DTC,2026-02-21,2026-11-23,False,active,CONFIDENTIAL
+SSI-0170,CP-087,Falcon Markets (synthetic),asset_manager,US,USD,all,Custodian One (synthetic),SYNTUSAVXXX,ACCT-26952404,DTC,2023-10-12,2026-03-10,False,active,CONFIDENTIAL
+SSI-0171,CP-088,Lumen Partners (synthetic),broker_dealer,IN,INR,all,Keystone Settlement Bank (synthetic),SYNKINGGXXX,ACCT-52866203,NSDL,2026-04-18,2026-07-09,False,active,CONFIDENTIAL
+SSI-0172,CP-089,Harbor Advisors (synthetic),broker_dealer,HK,HKD,all,Harbour Trust Custody (synthetic),SYNNHKXPXXX,ACCT-85773203,CCASS,2024-10-22,2026-05-27,False,active,CONFIDENTIAL
+SSI-0173,CP-089,Harbor Advisors (synthetic),broker_dealer,HK,USD,all,Banyan Custodial Services (synthetic),SYNGHKMGXXX,ACCT-67033279,DTC,2024-11-17,2026-07-25,True,active,CONFIDENTIAL
+SSI-0174,CP-090,Onyx Partners (synthetic),broker_dealer,IN,INR,all,Keystone Settlement Bank (synthetic),SYNKINZZXXX,ACCT-71243310,NSDL,2024-09-16,2025-12-15,False,active,CONFIDENTIAL
+SSI-0175,CP-091,Delta Investments (synthetic),asset_manager,US,USD,all,Banyan Custodial Services (synthetic),SYNQUSLEXXX,ACCT-11868625,DTC,2024-09-15,2026-03-11,False,active,CONFIDENTIAL
+SSI-0176,CP-092,Granite Investments (synthetic),custodian,IN,INR,all,Northgate Custody (synthetic),SYNTINMFXXX,ACCT-26115461,NSDL,2026-02-08,2026-10-29,False,active,CONFIDENTIAL
+SSI-0177,CP-093,Onyx Advisors (synthetic),broker_dealer,GB,GBP,equity,Meridian Securities Services (synthetic),SYNYGBMAXXX,ACCT-86001832,CREST,2024-06-16,2026-06-01,False,active,CONFIDENTIAL
+SSI-0178,CP-093,Onyx Advisors (synthetic),broker_dealer,GB,GBP,bond,Northgate Custody (synthetic),SYNDGBYNXXX,ACCT-52082959,Euroclear,2024-06-18,2026-02-19,False,active,CONFIDENTIAL
+SSI-0179,CP-093,Onyx Advisors (synthetic),broker_dealer,GB,USD,all,Harbour Trust Custody (synthetic),SYNXGBFXXXX,ACCT-85930244,DTC,2025-02-10,2026-05-11,False,active,CONFIDENTIAL
+SSI-0180,CP-094,Indigo Asset Management (synthetic),broker_dealer,US,USD,all,Banyan Custodial Services (synthetic),SYNFUSJDXXX,ACCT-78127933,DTC,2026-07-09,2026-11-19,False,active,CONFIDENTIAL
+SSI-0181,CP-095,Tamarind Capital (synthetic),broker_dealer,IN,INR,all,Keystone Settlement Bank (synthetic),SYNGINLMXXX,ACCT-93523269,NSDL,2026-01-20,2026-12-19,False,active,CONFIDENTIAL
+SSI-0182,CP-095,Tamarind Capital (synthetic),broker_dealer,IN,USD,all,Harbour Trust Custody (synthetic),SYNSINWPXXX,ACCT-69847354,DTC,2023-08-31,2025-12-17,False,active,CONFIDENTIAL
+SSI-0183,CP-096,Riverside Securities (synthetic),broker_dealer,IN,INR,equity,Tidewater Global Custody (synthetic),SYNMINWLXXX,ACCT-10203199,NSDL,2026-04-06,2026-07-24,False,active,CONFIDENTIAL
+SSI-0184,CP-096,Riverside Securities (synthetic),broker_dealer,IN,INR,bond,Keystone Settlement Bank (synthetic),SYNVINRDXXX,ACCT-85927378,NSDL,2023-10-02,2025-12-11,False,active,CONFIDENTIAL
+SSI-0185,CP-097,Ember Markets (synthetic),broker_dealer,IN,INR,all,Harbour Trust Custody (synthetic),SYNKINNDXXX,ACCT-41572381,NSDL,2026-02-02,2026-04-08,False,active,CONFIDENTIAL
+SSI-0186,CP-097,Ember Markets (synthetic),broker_dealer,IN,USD,all,Tidewater Global Custody (synthetic),SYNYINAKXXX,ACCT-12205054,DTC,2024-01-22,2026-03-31,True,active,CONFIDENTIAL
+SSI-0187,CP-098,Quartz Bank (synthetic),bank,IN,INR,equity,Harbour Trust Custody (synthetic),SYNYINNKXXX,ACCT-77235896,NSDL,2025-07-27,2026-02-26,True,active,CONFIDENTIAL
+SSI-0188,CP-098,Quartz Bank (synthetic),bank,IN,INR,bond,Tidewater Global Custody (synthetic),SYNGINYLXXX,ACCT-21607983,NSDL,2025-02-25,2026-11-06,True,active,CONFIDENTIAL
+SSI-0189,CP-098,Quartz Bank (synthetic),bank,IN,USD,all,Northgate Custody (synthetic),SYNCINPZXXX,ACCT-29869210,DTC,2023-12-15,2026-03-07,False,active,CONFIDENTIAL
+SSI-0190,CP-099,Aster Asset Management (synthetic),broker_dealer,US,USD,equity,Keystone Settlement Bank (synthetic),SYNKUSVXXXX,ACCT-81412394,DTC,2026-03-25,2026-05-04,False,active,CONFIDENTIAL
+SSI-0191,CP-099,Aster Asset Management (synthetic),broker_dealer,US,USD,bond,Silverline Depository Services (synthetic),SYNTUSQDXXX,ACCT-28269030,Fedwire,2023-08-20,2025-12-29,True,active,CONFIDENTIAL
+SSI-0192,CP-100,Lumen Advisors (synthetic),broker_dealer,HK,HKD,all,Custodian One (synthetic),SYNUHKALXXX,ACCT-68672027,CCASS,2024-08-23,2026-07-26,True,active,CONFIDENTIAL
+SSI-0193,CP-101,Tamarind Partners (synthetic),broker_dealer,US,USD,all,Meridian Securities Services (synthetic),SYNLUSQQXXX,ACCT-42398245,DTC,2024-12-28,2026-11-08,False,active,CONFIDENTIAL
+SSI-0194,CP-102,Falcon Securities (synthetic),asset_manager,SG,SGD,all,Tidewater Global Custody (synthetic),SYNYSGTVXXX,ACCT-31939568,CDP,2024-09-10,2025-12-04,False,active,CONFIDENTIAL
+SSI-0195,CP-102,Falcon Securities (synthetic),asset_manager,SG,USD,all,Northgate Custody (synthetic),SYNASGADXXX,ACCT-21959518,DTC,2025-07-02,2026-10-28,False,active,CONFIDENTIAL
+SSI-0196,CP-103,Summit Markets (synthetic),bank,IN,INR,all,Keystone Settlement Bank (synthetic),SYNRINGRXXX,ACCT-34272369,NSDL,2024-08-18,2025-11-27,True,active,CONFIDENTIAL
+SSI-0197,CP-104,Birch Bank (synthetic),bank,IN,INR,all,Northgate Custody (synthetic),SYNZINTNXXX,ACCT-12401253,NSDL,2026-01-19,2026-06-12,False,active,CONFIDENTIAL
+SSI-0198,CP-104,Birch Bank (synthetic),bank,IN,USD,equity,Northgate Custody (synthetic),SYNQINFCXXX,ACCT-90041319,DTC,2025-02-04,2026-03-05,False,active,CONFIDENTIAL
+SSI-0199,CP-104,Birch Bank (synthetic),bank,IN,USD,bond,Banyan Custodial Services (synthetic),SYNBINCKXXX,ACCT-47421450,Fedwire,2024-10-30,2026-11-23,False,active,CONFIDENTIAL
+SSI-0200,CP-105,Pinnacle Advisors (synthetic),custodian,US,USD,equity,Meridian Securities Services (synthetic),SYNLUSAUXXX,ACCT-49587655,DTC,2025-11-24,2026-11-10,False,active,CONFIDENTIAL
+SSI-0201,CP-105,Pinnacle Advisors (synthetic),custodian,US,USD,bond,Custodian One (synthetic),SYNMUSXMXXX,ACCT-57822780,Fedwire,2025-09-16,2026-09-13,False,active,CONFIDENTIAL
+SSI-0202,CP-106,Granite Asset Management (synthetic),asset_manager,IN,INR,all,Northgate Custody (synthetic),SYNMINFSXXX,ACCT-24811740,NSDL,2023-10-16,2026-01-09,False,active,CONFIDENTIAL
+SSI-0203,CP-106,Granite Asset Management (synthetic),asset_manager,IN,USD,all,Meridian Securities Services (synthetic),SYNCINKLXXX,ACCT-77564610,DTC,2025-07-18,2026-10-21,False,active,CONFIDENTIAL
+SSI-0204,CP-107,Tamarind Markets (synthetic),asset_manager,IN,INR,equity,Northgate Custody (synthetic),SYNCINRUXXX,ACCT-46918367,NSDL,2025-12-12,2026-02-07,False,active,CONFIDENTIAL
+SSI-0205,CP-107,Tamarind Markets (synthetic),asset_manager,IN,INR,bond,Keystone Settlement Bank (synthetic),SYNDINNUXXX,ACCT-99633953,NSDL,2024-05-30,2026-02-02,False,active,CONFIDENTIAL
+SSI-0206,CP-108,Nimbus Investments (synthetic),custodian,US,USD,all,Banyan Custodial Services (synthetic),SYNBUSCKXXX,ACCT-99702964,DTC,2024-03-25,2025-12-17,False,active,CONFIDENTIAL
+SSI-0207,CP-109,Nimbus Capital (synthetic),broker_dealer,GB,GBP,all,Meridian Securities Services (synthetic),SYNCGBLRXXX,ACCT-10110533,CREST,2025-12-27,2026-07-24,False,active,CONFIDENTIAL
+SSI-0208,CP-110,Delta Asset Management (synthetic),bank,SG,SGD,all,Harbour Trust Custody (synthetic),SYNZSGZWXXX,ACCT-60945878,CDP,2025-01-01,2026-01-28,False,active,CONFIDENTIAL
+SSI-0209,CP-110,Delta Asset Management (synthetic),bank,SG,USD,equity,Keystone Settlement Bank (synthetic),SYNYSGUKXXX,ACCT-78383301,DTC,2025-01-04,2026-03-21,False,active,CONFIDENTIAL
+SSI-0210,CP-110,Delta Asset Management (synthetic),bank,SG,USD,bond,Banyan Custodial Services (synthetic),SYNBSGZZXXX,ACCT-77823220,Fedwire,2026-01-19,2026-07-22,False,active,CONFIDENTIAL
+SSI-0211,CP-111,Tamarind Advisors (synthetic),asset_manager,GB,GBP,all,Northgate Custody (synthetic),SYNTGBJQXXX,ACCT-70465402,CREST,2025-03-28,2026-02-16,False,active,CONFIDENTIAL
+SSI-0212,CP-111,Tamarind Advisors (synthetic),asset_manager,GB,USD,equity,Tidewater Global Custody (synthetic),SYNYGBWJXXX,ACCT-83561858,DTC,2024-06-21,2026-06-06,False,active,CONFIDENTIAL
+SSI-0213,CP-111,Tamarind Advisors (synthetic),asset_manager,GB,USD,bond,Banyan Custodial Services (synthetic),SYNPGBELXXX,ACCT-16981180,Fedwire,2024-10-15,2026-01-14,True,active,CONFIDENTIAL
+SSI-0214,CP-112,Cobalt Capital (synthetic),asset_manager,IN,INR,all,Tidewater Global Custody (synthetic),SYNXINBCXXX,ACCT-86475820,NSDL,2025-11-20,2026-07-13,False,active,CONFIDENTIAL
+SSI-0215,CP-112,Cobalt Capital (synthetic),asset_manager,IN,USD,all,Custodian One (synthetic),SYNHINDBXXX,ACCT-62736506,DTC,2026-04-29,2026-10-11,False,active,CONFIDENTIAL
+SSI-0216,CP-113,Granite Bank (synthetic),broker_dealer,US,USD,equity,Silverline Depository Services (synthetic),SYNHUSWFXXX,ACCT-70983945,DTC,2025-09-11,2026-08-10,True,active,CONFIDENTIAL
+SSI-0217,CP-113,Granite Bank (synthetic),broker_dealer,US,USD,bond,Northgate Custody (synthetic),SYNNUSQLXXX,ACCT-25771436,Fedwire,2025-02-07,2026-05-17,False,active,CONFIDENTIAL
+SSI-0218,CP-114,Ember Investments (synthetic),bank,IN,INR,all,Harbour Trust Custody (synthetic),SYNDINZBXXX,ACCT-15260493,NSDL,2024-06-10,2026-01-23,False,active,CONFIDENTIAL
+SSI-0219,CP-114,Ember Investments (synthetic),bank,IN,USD,all,Keystone Settlement Bank (synthetic),SYNUINQJXXX,ACCT-35045607,DTC,2026-06-10,2026-10-13,True,active,CONFIDENTIAL
+SSI-0220,CP-115,Onyx Investments (synthetic),bank,IN,INR,all,Harbour Trust Custody (synthetic),SYNYINCUXXX,ACCT-21778089,NSDL,2024-09-22,2026-07-14,False,active,CONFIDENTIAL
+SSI-0221,CP-115,Onyx Investments (synthetic),bank,IN,USD,all,Tidewater Global Custody (synthetic),SYNJINWJXXX,ACCT-92300728,DTC,2024-09-13,2026-06-06,True,active,CONFIDENTIAL
+SSI-0222,CP-116,Tamarind Securities (synthetic),custodian,GB,GBP,all,Banyan Custodial Services (synthetic),SYNZGBAFXXX,ACCT-52956420,CREST,2025-12-19,2026-11-26,False,active,CONFIDENTIAL
+SSI-0223,CP-116,Tamarind Securities (synthetic),custodian,GB,USD,equity,Silverline Depository Services (synthetic),SYNWGBCGXXX,ACCT-38582462,DTC,2025-12-23,2026-08-22,False,active,CONFIDENTIAL
+SSI-0224,CP-116,Tamarind Securities (synthetic),custodian,GB,USD,bond,Northgate Custody (synthetic),SYNXGBCXXXX,ACCT-11945463,Fedwire,2024-12-23,2026-06-18,False,active,CONFIDENTIAL
+SSI-0225,CP-117,Cobalt Partners (synthetic),asset_manager,HK,HKD,all,Keystone Settlement Bank (synthetic),SYNNHKYEXXX,ACCT-17133363,CCASS,2025-06-10,2026-04-22,False,active,CONFIDENTIAL
+SSI-0226,CP-117,Cobalt Partners (synthetic),asset_manager,HK,USD,equity,Tidewater Global Custody (synthetic),SYNQHKWZXXX,ACCT-61095100,DTC,2026-07-03,2026-09-10,False,active,CONFIDENTIAL
+SSI-0227,CP-117,Cobalt Partners (synthetic),asset_manager,HK,USD,bond,Tidewater Global Custody (synthetic),SYNQHKUAXXX,ACCT-70257313,Fedwire,2024-07-21,2026-05-04,False,active,CONFIDENTIAL
+SSI-0228,CP-118,Aster Investments (synthetic),broker_dealer,US,USD,all,Silverline Depository Services (synthetic),SYNHUSVLXXX,ACCT-39942772,DTC,2024-09-19,2026-01-16,True,active,CONFIDENTIAL
+SSI-0229,CP-119,Maple Investments (synthetic),asset_manager,IN,INR,all,Northgate Custody (synthetic),SYNJINZLXXX,ACCT-69143053,NSDL,2024-09-11,2026-08-19,False,active,CONFIDENTIAL
+SSI-0230,CP-120,Ember Partners (synthetic),asset_manager,HK,HKD,all,Meridian Securities Services (synthetic),SYNNHKCWXXX,ACCT-21084561,CCASS,2024-04-11,2026-09-15,False,active,CONFIDENTIAL
+SSI-0231,CP-121,Summit Capital (synthetic),broker_dealer,IN,INR,all,Custodian One (synthetic),SYNLINXHXXX,ACCT-60058691,NSDL,2023-12-31,2026-01-24,False,active,CONFIDENTIAL
+SSI-0232,CP-121,Summit Capital (synthetic),broker_dealer,IN,USD,equity,Silverline Depository Services (synthetic),SYNCINTQXXX,ACCT-15376050,DTC,2024-05-29,2026-01-17,False,active,CONFIDENTIAL
+SSI-0233,CP-121,Summit Capital (synthetic),broker_dealer,IN,USD,bond,Tidewater Global Custody (synthetic),SYNHINNXXXX,ACCT-79653482,Fedwire,2024-12-13,2026-05-09,False,active,CONFIDENTIAL
+SSI-0234,CP-122,Quartz Investments (synthetic),broker_dealer,GB,GBP,all,Tidewater Global Custody (synthetic),SYNQGBHTXXX,ACCT-60769771,CREST,2026-06-25,2026-12-12,True,active,CONFIDENTIAL
+SSI-0235,CP-122,Quartz Investments (synthetic),broker_dealer,GB,USD,all,Tidewater Global Custody (synthetic),SYNEGBLDXXX,ACCT-85896337,DTC,2024-07-11,2026-11-20,False,active,CONFIDENTIAL
+SSI-0236,CP-123,Onyx Bank (synthetic),broker_dealer,US,USD,all,Tidewater Global Custody (synthetic),SYNQUSYSXXX,ACCT-90208934,DTC,2024-12-07,2025-12-05,True,active,CONFIDENTIAL
+SSI-0237,CP-124,Delta Securities (synthetic),bank,US,USD,all,Banyan Custodial Services (synthetic),SYNMUSBGXXX,ACCT-90707870,DTC,2025-01-10,2026-09-16,False,active,CONFIDENTIAL
+SSI-0238,CP-125,Riverside Investments (synthetic),broker_dealer,IN,INR,equity,Tidewater Global Custody (synthetic),SYNJINPCXXX,ACCT-66728541,NSDL,2024-06-16,2026-11-10,False,active,CONFIDENTIAL
+SSI-0239,CP-125,Riverside Investments (synthetic),broker_dealer,IN,INR,bond,Harbour Trust Custody (synthetic),SYNVINHKXXX,ACCT-43409625,NSDL,2025-11-21,2026-08-28,False,active,CONFIDENTIAL
+SSI-0240,CP-126,Granite Partners (synthetic),broker_dealer,DE,EUR,all,Northgate Custody (synthetic),SYNADEDRXXX,ACCT-12511451,Clearstream,2024-04-14,2026-08-30,True,active,CONFIDENTIAL
+SSI-0241,CP-127,Maple Partners (synthetic),broker_dealer,IN,INR,all,Custodian One (synthetic),SYNRINRSXXX,ACCT-63375567,NSDL,2024-04-14,2026-07-12,False,active,CONFIDENTIAL
+SSI-0242,CP-128,Tamarind Asset Management (synthetic),custodian,US,USD,all,Custodian One (synthetic),SYNSUSMQXXX,ACCT-54484563,DTC,2025-05-19,2025-12-26,False,active,CONFIDENTIAL
+SSI-0243,CP-129,Birch Capital (synthetic),asset_manager,US,USD,equity,Tidewater Global Custody (synthetic),SYNKUSYKXXX,ACCT-18247118,DTC,2025-09-08,2026-05-14,False,active,CONFIDENTIAL
+SSI-0244,CP-129,Birch Capital (synthetic),asset_manager,US,USD,bond,Keystone Settlement Bank (synthetic),SYNNUSZFXXX,ACCT-65698133,Fedwire,2025-12-18,2026-06-25,False,active,CONFIDENTIAL
+SSI-0245,CP-130,Falcon Investments (synthetic),broker_dealer,IN,INR,all,Meridian Securities Services (synthetic),SYNCINKSXXX,ACCT-49238100,NSDL,2025-01-20,2026-01-29,False,active,CONFIDENTIAL
+SSI-0246,CP-130,Falcon Investments (synthetic),broker_dealer,IN,USD,all,Tidewater Global Custody (synthetic),SYNLINDHXXX,ACCT-36580937,DTC,2023-06-26,2025-11-30,False,active,CONFIDENTIAL
+SSI-0247,CP-131,Kestrel Bank (synthetic),custodian,IN,INR,equity,Silverline Depository Services (synthetic),SYNEINJVXXX,ACCT-52437917,NSDL,2024-03-30,2026-04-26,False,active,CONFIDENTIAL
+SSI-0248,CP-131,Kestrel Bank (synthetic),custodian,IN,INR,bond,Silverline Depository Services (synthetic),SYNFINHXXXX,ACCT-73014095,NSDL,2024-10-19,2026-06-18,True,active,CONFIDENTIAL
+SSI-0249,CP-131,Kestrel Bank (synthetic),custodian,IN,USD,equity,Meridian Securities Services (synthetic),SYNWINEGXXX,ACCT-43145746,DTC,2025-02-12,2026-06-02,False,active,CONFIDENTIAL
+SSI-0250,CP-131,Kestrel Bank (synthetic),custodian,IN,USD,bond,Keystone Settlement Bank (synthetic),SYNEINCZXXX,ACCT-44258266,Fedwire,2025-09-08,2025-12-06,False,active,CONFIDENTIAL
+SSI-0251,CP-132,Falcon Bank (synthetic),asset_manager,IN,INR,equity,Northgate Custody (synthetic),SYNSINTQXXX,ACCT-70726324,NSDL,2024-11-26,2026-11-08,False,active,CONFIDENTIAL
+SSI-0252,CP-132,Falcon Bank (synthetic),asset_manager,IN,INR,bond,Custodian One (synthetic),SYNUINMKXXX,ACCT-48224979,NSDL,2025-01-19,2026-12-12,False,active,CONFIDENTIAL
+SSI-0253,CP-133,Harbor Bank (synthetic),asset_manager,SG,SGD,all,Custodian One (synthetic),SYNYSGJTXXX,ACCT-94598488,CDP,2024-09-24,2026-07-16,True,active,CONFIDENTIAL
+SSI-0254,CP-133,Harbor Bank (synthetic),asset_manager,SG,USD,all,Tidewater Global Custody (synthetic),SYNQSGMTXXX,ACCT-81175085,DTC,2024-07-20,2026-04-30,False,active,CONFIDENTIAL
+SSI-0255,CP-134,Kestrel Investments (synthetic),broker_dealer,US,USD,all,Keystone Settlement Bank (synthetic),SYNPUSVVXXX,ACCT-67617804,DTC,2025-01-02,2026-01-05,False,active,CONFIDENTIAL
+SSI-0256,CP-135,Granite Markets (synthetic),bank,US,USD,equity,Harbour Trust Custody (synthetic),SYNZUSQBXXX,ACCT-97017757,DTC,2024-10-24,2026-02-05,False,active,CONFIDENTIAL
+SSI-0257,CP-135,Granite Markets (synthetic),bank,US,USD,bond,Meridian Securities Services (synthetic),SYNDUSLEXXX,ACCT-90503049,Fedwire,2025-05-29,2026-09-15,True,active,CONFIDENTIAL
+SSI-0258,CP-136,Nimbus Markets (synthetic),broker_dealer,IN,INR,all,Custodian One (synthetic),SYNHINDPXXX,ACCT-79581087,NSDL,2025-09-19,2026-01-18,False,active,CONFIDENTIAL
+SSI-0259,CP-136,Nimbus Markets (synthetic),broker_dealer,IN,USD,equity,Keystone Settlement Bank (synthetic),SYNAINVPXXX,ACCT-44776464,DTC,2024-01-20,2026-02-13,False,active,CONFIDENTIAL
+SSI-0260,CP-136,Nimbus Markets (synthetic),broker_dealer,IN,USD,bond,Northgate Custody (synthetic),SYNCINUFXXX,ACCT-87551734,Fedwire,2025-11-13,2026-07-31,False,active,CONFIDENTIAL
+SSI-0261,CP-137,Kestrel Asset Management (synthetic),broker_dealer,IN,INR,equity,Keystone Settlement Bank (synthetic),SYNXINBSXXX,ACCT-71357333,NSDL,2025-02-27,2026-06-13,False,active,CONFIDENTIAL
+SSI-0262,CP-137,Kestrel Asset Management (synthetic),broker_dealer,IN,INR,bond,Harbour Trust Custody (synthetic),SYNDINYGXXX,ACCT-71111258,NSDL,2023-11-24,2026-03-05,False,active,CONFIDENTIAL
+SSI-0263,CP-137,Kestrel Asset Management (synthetic),broker_dealer,IN,USD,all,Custodian One (synthetic),SYNGINWXXXX,ACCT-26841238,DTC,2024-07-30,2026-11-14,False,active,CONFIDENTIAL
+SSI-0264,CP-138,Juniper Bank (synthetic),bank,IN,INR,equity,Harbour Trust Custody (synthetic),SYNPINHFXXX,ACCT-54058187,NSDL,2024-04-24,2025-12-29,False,active,CONFIDENTIAL
+SSI-0265,CP-138,Juniper Bank (synthetic),bank,IN,INR,bond,Banyan Custodial Services (synthetic),SYNFINUFXXX,ACCT-31556991,NSDL,2023-12-15,2026-04-20,False,active,CONFIDENTIAL
+SSI-0266,CP-138,Juniper Bank (synthetic),bank,IN,USD,equity,Silverline Depository Services (synthetic),SYNYINKVXXX,ACCT-69601173,DTC,2024-07-20,2026-07-16,False,active,CONFIDENTIAL
+SSI-0267,CP-138,Juniper Bank (synthetic),bank,IN,USD,bond,Silverline Depository Services (synthetic),SYNKINXCXXX,ACCT-54749443,Fedwire,2026-01-30,2026-11-24,False,active,CONFIDENTIAL
+SSI-0268,CP-139,Birch Advisors (synthetic),bank,DE,EUR,all,Custodian One (synthetic),SYNLDELMXXX,ACCT-91727514,Clearstream,2025-12-02,2026-09-13,False,active,CONFIDENTIAL
+SSI-0269,CP-139,Birch Advisors (synthetic),bank,DE,USD,all,Northgate Custody (synthetic),SYNTDEPVXXX,ACCT-51066150,DTC,2025-02-18,2026-10-05,False,active,CONFIDENTIAL
+SSI-0270,CP-140,Lumen Investments (synthetic),broker_dealer,IN,INR,all,Custodian One (synthetic),SYNWINLAXXX,ACCT-74425509,NSDL,2025-11-09,2026-03-09,False,active,CONFIDENTIAL
+SSI-0271,CP-140,Lumen Investments (synthetic),broker_dealer,IN,USD,all,Keystone Settlement Bank (synthetic),SYNBINEVXXX,ACCT-11237264,DTC,2026-07-03,2026-12-05,False,active,CONFIDENTIAL
+SSI-0272,CP-141,Falcon Partners (synthetic),bank,US,USD,all,Northgate Custody (synthetic),SYNRUSCMXXX,ACCT-95253740,DTC,2023-10-20,2026-03-22,False,active,CONFIDENTIAL
+SSI-0273,CP-142,Pinnacle Bank (synthetic),asset_manager,US,USD,equity,Custodian One (synthetic),SYNKUSURXXX,ACCT-18791631,DTC,2024-03-29,2026-05-30,False,active,CONFIDENTIAL
+SSI-0274,CP-142,Pinnacle Bank (synthetic),asset_manager,US,USD,bond,Custodian One (synthetic),SYNAUSMNXXX,ACCT-45014036,Fedwire,2025-04-17,2026-10-15,True,active,CONFIDENTIAL
+SSI-0275,CP-143,Riverside Advisors (synthetic),broker_dealer,IN,INR,equity,Northgate Custody (synthetic),SYNZINKWXXX,ACCT-12556944,NSDL,2025-02-22,2026-01-22,False,active,CONFIDENTIAL
+SSI-0276,CP-143,Riverside Advisors (synthetic),broker_dealer,IN,INR,bond,Banyan Custodial Services (synthetic),SYNNINSRXXX,ACCT-62437163,NSDL,2026-01-04,2026-07-09,False,active,CONFIDENTIAL
+SSI-0277,CP-143,Riverside Advisors (synthetic),broker_dealer,IN,USD,all,Tidewater Global Custody (synthetic),SYNYINHNXXX,ACCT-38393044,DTC,2025-07-01,2025-12-06,False,active,CONFIDENTIAL
+SSI-0278,CP-144,Tamarind Investments (synthetic),broker_dealer,GB,GBP,all,Meridian Securities Services (synthetic),SYNFGBGLXXX,ACCT-43579620,CREST,2024-01-09,2025-11-28,False,active,CONFIDENTIAL
+SSI-0279,CP-144,Tamarind Investments (synthetic),broker_dealer,GB,USD,all,Banyan Custodial Services (synthetic),SYNZGBEXXXX,ACCT-87476424,DTC,2023-11-27,2025-12-31,False,active,CONFIDENTIAL
+SSI-0280,CP-145,Falcon Asset Management (synthetic),asset_manager,US,USD,equity,Northgate Custody (synthetic),SYNSUSJLXXX,ACCT-76929617,DTC,2025-03-13,2026-04-17,False,active,CONFIDENTIAL
+SSI-0281,CP-145,Falcon Asset Management (synthetic),asset_manager,US,USD,bond,Banyan Custodial Services (synthetic),SYNWUSFYXXX,ACCT-58062211,Fedwire,2025-03-31,2026-04-16,False,active,CONFIDENTIAL
+SSI-0282,CP-146,Ember Asset Management (synthetic),broker_dealer,US,USD,all,Tidewater Global Custody (synthetic),SYNXUSHNXXX,ACCT-34525056,DTC,2026-09-26,2026-11-21,False,active,CONFIDENTIAL
+SSI-0283,CP-147,Indigo Markets (synthetic),bank,IN,INR,equity,Tidewater Global Custody (synthetic),SYNQINHSXXX,ACCT-93927669,NSDL,2025-02-06,2026-10-25,False,active,CONFIDENTIAL
+SSI-0284,CP-147,Indigo Markets (synthetic),bank,IN,INR,bond,Silverline Depository Services (synthetic),SYNRINVHXXX,ACCT-39947527,NSDL,2026-05-14,2026-10-17,True,active,CONFIDENTIAL
+SSI-0285,CP-148,Nimbus Asset Management (synthetic),broker_dealer,GB,GBP,equity,Custodian One (synthetic),SYNUGBJDXXX,ACCT-44797069,CREST,2025-05-22,2026-10-26,False,active,CONFIDENTIAL
+SSI-0286,CP-148,Nimbus Asset Management (synthetic),broker_dealer,GB,GBP,bond,Custodian One (synthetic),SYNVGBUPXXX,ACCT-46674812,Euroclear,2023-12-08,2025-12-31,False,active,CONFIDENTIAL
+SSI-0287,CP-148,Nimbus Asset Management (synthetic),broker_dealer,GB,USD,equity,Harbour Trust Custody (synthetic),SYNJGBBDXXX,ACCT-19776439,DTC,2024-10-27,2026-09-29,False,active,CONFIDENTIAL
+SSI-0288,CP-148,Nimbus Asset Management (synthetic),broker_dealer,GB,USD,bond,Northgate Custody (synthetic),SYNUGBSKXXX,ACCT-98990837,Fedwire,2024-04-21,2025-11-28,False,active,CONFIDENTIAL
+SSI-0289,CP-149,Riverside Capital (synthetic),broker_dealer,IN,INR,all,Silverline Depository Services (synthetic),SYNXINLQXXX,ACCT-78253213,NSDL,2025-06-02,2026-08-30,False,active,CONFIDENTIAL
+SSI-0290,CP-150,Birch Partners (synthetic),broker_dealer,IN,INR,equity,Harbour Trust Custody (synthetic),SYNFINWWXXX,ACCT-98452652,NSDL,2023-08-17,2026-01-11,False,active,CONFIDENTIAL
+SSI-0291,CP-150,Birch Partners (synthetic),broker_dealer,IN,INR,bond,Keystone Settlement Bank (synthetic),SYNVINVUXXX,ACCT-45838643,NSDL,2024-12-30,2026-11-25,False,active,CONFIDENTIAL

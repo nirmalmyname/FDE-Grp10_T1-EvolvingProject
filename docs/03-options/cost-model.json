@@ -1,0 +1,34 @@
+{
+  "source": "docs/03-options/cost_model.py",
+  "breaks_per_month": 27084,
+  "inr_per_usd": 85.0,
+  "options": {
+    "A": {
+      "tokens_per_break_usd": 0.0010740180000000002,
+      "tokens_month_usd": 29.088703512000006,
+      "infra_month_usd": 363.16192638143997,
+      "monthly_usd": 392.25062989343996,
+      "per_break_usd": 0.014482743682374833,
+      "per_break_inr": 1.2310332130018609,
+      "eval_run_usd": 0.36516612000000004
+    },
+    "B": {
+      "tokens_per_break_usd": 0.000647261556,
+      "tokens_month_usd": 17.530431982704002,
+      "infra_month_usd": 374.5157596452,
+      "monthly_usd": 392.04619162790397,
+      "per_break_usd": 0.014475195378374833,
+      "per_break_inr": 1.2303916071618608,
+      "eval_run_usd": 0.22006892904000003
+    },
+    "C": {
+      "tokens_per_break_usd": 0.0526131809693,
+      "tokens_month_usd": 1424.975393372521,
+      "infra_month_usd": 370.325186391,
+      "monthly_usd": 1795.300579763521,
+      "per_break_usd": 0.06628638974167482,
+      "per_break_inr": 5.634343128042359,
+      "eval_run_usd": 17.888481529562
+    }
+  }
+}
