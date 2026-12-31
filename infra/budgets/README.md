@@ -28,4 +28,10 @@ make budgets-check                              # spend vs limit, notification s
 
 | Date | Who | Result |
 |------|-----|--------|
-| _pending deploy_ | Nirmal Kumar | Template validated: `cfn-lint` clean and `aws cloudformation validate-template` OK on 2026-12-31. Not yet deployed |
+| 2026-12-31 | Nirmal Kumar | Template validated: `cfn-lint` clean and `aws cloudformation validate-template` OK. |
+| 2026-12-31 | Nirmal Kumar | **Checked, deploy held (M).** Read-only check of the sandbox account: it is a **shared lab account** (role `getlabs-fde-sagemaker-exec`, other cohort stacks present). Existing account budgets already show **$1,506 actual vs a $25 limit** this month. `sdc-budgets` does not exist. Deploying our $500 account-wide budget would fire 50/80/100% alerts at once on the *cohort's* spend, not SDC's, so it was not deployed. |
+
+**Decision needed (lab admin / mentor):** budgets in a shared account must be scoped to SDC spend. Options: (1) activate the
+`Project` cost-allocation tag in the payer account and add a `TagKeyValue: user:Project$sdc` cost filter to both budgets;
+(2) a dedicated team sandbox account, where the template works as is; (3) the lab provider's existing budgets plus a
+per-team Cost Explorer report. Until then, track SDC spend from token logs (2.1) and the cost model.
