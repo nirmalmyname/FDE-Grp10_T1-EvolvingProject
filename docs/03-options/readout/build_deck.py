@@ -23,10 +23,9 @@ SLIDES = [
     {
         "title": "Settlement Desk Copilot",
         "subtitle": "Sprint 1 readout to the Head of Settlement Operations\n"
-        "Group 10, Team 1: Rahul Bhosale (Solution Architect, TL 1) · Nirmal Kumar (Platform & DevOps)"
-        " · Vivek Joshi (Trust & Eval)\nDiscover · frame · value · options  |  Synthetic data only",
+        "Group 10, Team 1: Nirmal Kumar (Platform & DevOps)\nDiscover · frame · value · options  |  Synthetic data only",
         "notes": "0:00-0:30. Purpose: agree the problem, the value case and the recommended option, "
-        "and get three decisions from you at the end.",
+        "and get five decisions from you at the end.",
     },
     {
         "title": "The desk is running out of time to fix breaks",
@@ -108,11 +107,11 @@ SLIDES = [
         "title": "Problem statement",
         "two_col": (
             (
-                "In scope (pilot, one desk)",
+                "In scope (8-week pilot, one desk)",
                 [
                     "Triage all six break types with an SOP-cited recommendation",
                     "Read-only trade and SSI lookups",
-                    "Drafted counterparty messages, sent only after analyst approval",
+                    "Drafted messages for the four routine types (80% of volume), sent only after analyst approval",
                     "Approved fixes into the 18:00 IST batch file; full audit trail",
                 ],
             ),
