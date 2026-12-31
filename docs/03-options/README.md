@@ -205,7 +205,7 @@ Token columns are **per call**; the last column is US$ per break, so it already 
 
 ### 8. AWS Pricing Calculator (Sprint 1 acceptance: two options costed)
 
-Enter these at <https://calculator.aws/#/estimate> with region **Asia Pacific (Mumbai)**, then save each estimate and paste its link.
+Entered at <https://calculator.aws/#/estimate> with region **Asia Pacific (Mumbai)**; saved estimates and the assumptions used are below the table.
 Monthly quantities are for 27,084 breaks/month; cache and reasoning tokens are entered on the model's own lines.
 
 <!-- cost-model:calculator -->
@@ -227,6 +227,44 @@ Monthly quantities are for 27,084 breaks/month; cache and reasoning tokens are e
 | | AgentCore Memory (≈ 30 KB short-term events/break) | see infra table | $0.8125 | |
 | | **Total C** | | **$1,795** | |
 <!-- /cost-model:calculator -->
+
+#### Saved estimates (AWS Pricing Calculator, 2026-12-31)
+
+| Option | Saved estimate | Calculator total | Cost model ([§6](#6-summary-monthly-cost-and-cost-per-break)) | Difference |
+|--------|----------------|------------------|-------------------------------------------------------------|------------|
+| **B. Deterministic workflow** | <https://calculator.aws/#/estimate?id=ec27a884a963a39f138b1c0c352b427eb9fe49ab> | **$398.68 / month** | $392 (cached) · $401 (no cache) | +1.7% vs cached: reconciles |
+| **C. Agent with approval gate** | <https://calculator.aws/#/estimate?id=1f5d60a8311ef089b1b8f3d3f9e3f8e932ba0e1a> | **$2,226.05 / month** | $1,795 (cached) · $2,469 (no cache) | +24% vs cached, −10% vs no cache: reconciles (see below) |
+
+**Assumptions made when entering the estimates:**
+
+1. **Whole numbers for requests per minute.** The calculator does not accept decimals in "Average requests per minute", so the model's rates were rounded at 8 hours/day and 30 days/month:
+
+   | Line | Model rate | Entered | Effect on volume |
+   |------|------------|---------|------------------|
+   | B classify | 1.92 / min | 2 | +4% |
+   | B extract | 0.83 / min | 1 | +20% |
+   | B propose | 1.88 / min | 2 | +6% |
+   | B draft | 1.62 / min | 2 | +23% |
+   | C agent turns | 7.17 / min | 7 | −2% |
+   | C extract | 0.83 / min | 1 | +20% |
+
+   B's lines are small, so rounding up adds only a few dollars. A finer fit (1 request/min with fractional hours per day) was not needed for a Sprint 1 estimate.
+2. **Claude Sonnet 5.5 instead of Sonnet 5.6.** Sonnet 5.6 is not listed in the calculator, so option C's agent line uses **Claude Sonnet 5.5**. The cost model keeps Sonnet 5.6 at its price-list rate ($2.20 / $11.00 per 1M tokens in-region).
+
+3. **Lambda entered with the request count only.** Option B's Lambda line has 162,504 requests/month, with no duration or memory. That volume falls inside the Lambda free tier (1M requests/month), so the calculator shows **$0**. The cost model's $4.10/month assumes 3 s × 512 MB per call with no free tier. The gap is under 1% of option B, so it was left as is.
+
+4. **Prompt caching on, cache rate entered as 0%.** The real caching set-up is not defined yet at this stage: which prefixes are cached, the cache lifetime, and the hit rate under the desk's intraday pattern (cost model §9 "Open"). So the cache rate was deliberately left at 0%, and **both totals are effectively no-cache figures**. That is why option C sits close to the model's no-cache total. Reconciling the agent line: no-cache model $2,098 × 7/7.17 (rounding) × 0.91 (global vs in-region price) ≈ **$1,862**, against the calculator's **$1,863**. With the model's assumed 95% prefix hit rate, C would drop to about $1,795, and B would barely move (≈ $392). Re-save the estimates with a real cache rate once Sprint 2 measures it.
+
+**Other differences found when the saved estimates were read back** (from each link's estimate data):
+
+5. **Inference route is not in-region.** The Nova Lite lines use "Geo Cross Region Inference" and the Claude lines use "Global". The calculator offered no in-region route for these models in Mumbai. Global pricing is about 9% below in-region pricing for Claude: Sonnet $2.00 / $10.00 vs $2.20 / $11.00 per 1M tokens. **These routes conflict with "data stays in the approved region" (I-4, I-5).** The pilot design still assumes in-region inference. We will confirm in-region model availability in `ap-south-1` before 2.1, and the enterprise architect and InfoSec must explicitly approve any cross-region route. This is logged as a risk: see [`../05-security/risk-register.md`](../05-security/risk-register.md) R-07.
+6. **AgentCore Runtime, Gateway and Memory are not in the calculator** (≈ $9/month in the model, under 1% of option C). Titan query embeddings (< $0.10/month) are also omitted.
+7. **Step Functions came out at $10.69**, against $9.48 in the model. This implies about **$0.028 per 1,000 transitions** in Mumbai, against the model's assumed $0.025 (the price API had no `ap-south-1` rows). It should update the model's (A) price in the next cost-model revision.
+
+**Conclusion:** the calculator confirms the cost model's shape.
+- **B costs about $400 a month and C about 5.6× that.** In both, OpenSearch Serverless is a fixed $361.
+- **For C, caching and model choice drive the cost.** With caching configured, C would land near the model's ≈ $1,795.
+- **Neither option's total changes the recommendation.**
 
 ### 9. Open (not yet measured)
 

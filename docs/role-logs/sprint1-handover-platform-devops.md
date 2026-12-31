@@ -4,7 +4,7 @@ From: Nirmal Kumar (M4)  To: Vivek Joshi (M5), Platform and DevOps in Sprint 2. 
 
 - **Open issues:**
   - The budget stack is validated but **not deployed**. Run `make budgets-deploy EMAIL=<team email>`, confirm the SNS email, then run `make budgets-check` and record the result in `infra/budgets/README.md`.
-  - The two **Pricing Calculator share links** are not yet pasted into `docs/03-options/README.md` §8. The entry table is generated.
+  - Pricing Calculator estimates are saved and reconciled (`docs/03-options/README.md` §8: B $398.68, C $2,226.05). Two follow-ups remain: the estimates use cross-region inference routes, and the cache rate is 0%.
   - The pilot budget cap is waiting on the sponsor. Update `MonthlyLimitUsd` when it is set.
   - `gh` CLI and GitHub credentials are not set up in the Studio space, so PRs are opened from the browser.
 - **Decisions made and why:**

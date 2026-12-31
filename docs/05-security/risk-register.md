@@ -11,7 +11,7 @@ Likelihood and impact are rated H/M/L.
 | R-04 | A poisoned or outdated SOP changes how breaks are resolved | Data integrity | M | M | SOP owner + versioning; citations shown to the analyst; contradictions flagged | Architect | 2.3, 3.6 |
 | R-05 | Hallucinated or uncited resolution | Model quality | M | M | Cite `doc § section`; escalate on empty retrieval; contextual grounding check | Builder | 2.3, 3.7 |
 | R-06 | Misclassification sends the break down the wrong SOP | Model quality | M | M | Confidence threshold (`SDC_MIN_CONFIDENCE`) → escalate; SC-1 CI gate | Builder | 2.1, 4.6 |
-| R-07 | Data leaves the approved region | Compliance | L | H | Region-pinned Bedrock / KB; no cross-region inference profiles without approval | Platform | 3.5 |
+| R-07 | Data leaves the approved region (the Pricing Calculator offered only Geo/Global inference routes for Nova Lite and Claude in Mumbai) | Compliance | M | H | Confirm in-region model availability in `ap-south-1` before 2.1; region-pinned Bedrock / KB; no cross-region inference profiles without enterprise-architect and InfoSec approval | Platform | 2.1, 3.5 |
 | R-08 | Analysts rubber-stamp approvals (automation bias) | Adoption / human oversight | M | H | Show diffs and citations; sample QA of approved drafts; training | Client Lead | 2.8, 3.9 |
 | R-09 | Adoption fails because the copilot is seen as a headcount play | Change | M | M | Position it as capacity; involve analysts in golden-set labelling | Client Lead | 3.9 |
 | R-10 | Token cost or latency overruns at volume | Cost | L | M | Cost model sensitivity; budgets and alarms; small model for classify | Platform | 1.7, 4.3 |
