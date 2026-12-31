@@ -2,7 +2,7 @@
 
 One page. Must be confirmed by the client role-player.
 
-**Status:** v1 final for Sprint 1, pending client sign-off.
+**Status:** v1 final for Sprint 1, pending client sign-off. The extended version, with synthetic baseline data and stakeholder needs, is in [`../02-value/README.md` §2](../02-value/README.md#2-problem-statement).
 
 - **Problem:** Northbridge's settlement desk handles about 1,200 trade breaks a day at about 22 minutes each. About 35% are escalated and about 6% are still open after T+2. The shorter settlement cycle cuts the time available to fix them, so the same process will produce more settlement fails (penalties, funding cost, client complaints, regulatory reporting). Analysts spend most of their time reading SOPs, looking up records in several systems and writing counterparty emails, not using their judgement.
 - **Who is affected:** settlement analysts and the ops team lead (workload), Head of Settlement Ops (fails and cost), compliance (four-eyes, audit), counterparties (message quality).

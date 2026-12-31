@@ -2,7 +2,7 @@
 
 Acceptance: every pain point tagged rule / RPA / workflow / RAG / agent with one line of why; at least 2 explicitly rejected as agent candidates.
 
-**Status:** v1 final for Sprint 1 · Sources: brief §1 baseline and break mix, role-played interviews (I-1 to I-3 in [interviews-and-inventory.md](interviews-and-inventory.md)).
+**Status:** v1 final for Sprint 1 · Sources: brief §1 baseline and break mix, synthetic role-played interviews (I-1 to I-7 in [README.md](README.md#discovery-interview-notes-increment-13---synthetic)).
 
 | ID | Pain point | Break type (share) | Source | Tag | Why (one line) | Agent candidate? |
 |----|-----------|--------------------|--------|-----|----------------|------------------|
@@ -13,8 +13,8 @@ Acceptance: every pain point tagged rule / RPA / workflow / RAG / agent with one
 | PP-05 | Analyst must read a corporate-action notice and recompute entitlement on a pending trade | Corporate-action impact (9%) | I-2, brief | **RAG-heavy agent** | Unstructured notices plus SOP interpretation, with variable steps. This is where tool choice pays off. | **Yes**, bounded, with approval |
 | PP-06 | Seller lacks stock on settlement date; funding/borrow decision needed | Insufficient securities (11%) | I-1, brief | **Deterministic alert, human decision** | Funding and borrow are commercial decisions that stay with a human. | **No** (rejected) |
 | PP-07 | Knowledge is spread over 40+ SOP pages, tribal knowledge and shared mailboxes, and SOPs sometimes contradict each other | All | I-2, brief | **RAG** | Cited answers from the SOPs; contradictions are flagged for an owner, not resolved by the model. | No: RAG only |
-| PP-08 | Free-form counterparty emails with forwarded text need key fields pulled out | All, esp. SSI and price | I-3, brief | **LLM extraction (workflow step)** | Bedrock/Textract extraction into a schema. It is one step, not an agent loop. | No |
+| PP-08 | Free-form counterparty emails with forwarded text need key fields pulled out | All, esp. SSI and price | I-2, I-5, brief | **LLM extraction (workflow step)** | Bedrock/Textract extraction into a schema. It is one step, not an agent loop. | No |
 | PP-09 | Any outbound message needs four-eyes, and the audit trail is assembled by hand | All | I-3 | **Workflow (approval gate + audit log)** | Approval is a control, so it must be deterministic and never left to the model. | No |
-| PP-10 | Fixes that reach Settlement Core are keyed manually before the 18:00 IST cut-off | SSI, allocation | I-1, brief App. C | **Workflow (batch file)** | The core has no API. An approved end-of-day batch file is the standard pattern. | No: no autonomous writes |
+| PP-10 | Fixes that reach Settlement Core are keyed manually before the 18:00 IST cut-off | SSI, allocation | I-6, brief App. C | **Workflow (batch file)** | The core has no API. An approved end-of-day batch file is the standard pattern. | No: no autonomous writes |
 
 **Conclusion for the sponsor:** about 55% of breaks (SSI + allocation) are fixed by checking a reference record and emailing, which needs a workflow, not an agent. Only corporate-action breaks (about 9%) and messy email intake justify agentic behaviour, and even those go through human approval. This shaped the preferred option in [../03-options/options-matrix.md](../03-options/options-matrix.md).

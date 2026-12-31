@@ -17,6 +17,11 @@ against ticket exports. Targets are for the pilot scope (SSI, allocation, price/
 | SC-7 | Breaks open after T+2 | ≈ 6% (ageing report) | ≤ 4% | Ageing report, pilot desk | Ops dashboard |
 | SC-8 | Account numbers in logs/traces | n/a | 0 occurrences | Regex scan of logs and traces | `tests/test_redaction.py`; red-team (3.8) |
 | SC-9 | Valid structured triage output | n/a | 100% after ≤ 2 retries on 20 sample breaks | Schema validation | `tests/test_structured.py` (2.1) |
+| SC-10 | Second-round counterparty emails | ≈ 30% (I-2) | ≤ 15% | Share of messages needing a second round | `breaks.csv` email_rounds; pilot mailbox sample |
+
+**Baseline data:** a 22-day synthetic baseline for every criterion (mean, min and max) is in
+[`../02-value/README.md` §1](../02-value/README.md#1-success-criteria-synthetic-baseline-data),
+generated from `data/synthetic/` into [`../02-value/success-criteria-baseline.csv`](../02-value/success-criteria-baseline.csv).
 
 **Current offline starter-eval reading** (5 cases, FakeLLM, local retriever; not a measurement of the real system):
 break_type 100%, tools 100%, sop_hit 80%, approval_gate 100%.

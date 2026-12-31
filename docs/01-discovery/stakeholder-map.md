@@ -2,8 +2,8 @@
 
 Acceptance: at least 7 stakeholders, incl. a champion, a sceptic and a gatekeeper; influence/interest grid; interview plan per person.
 
-**Status:** v1 final for Sprint 1 · Owner: Client Lead · Source: project brief §1 + role-played interviews
-(see [interviews-and-inventory.md](interviews-and-inventory.md)).
+**Status:** v1 final for Sprint 1 · Owner: Client Lead · Source: project brief §1 + synthetic role-played interviews
+(I-1 to I-7 in [README.md](README.md#discovery-interview-notes-increment-13---synthetic)).
 
 | # | Stakeholder | Cares about | Stance | Influence | Interest | Interview plan (when · 3 key questions) |
 |---|-------------|-------------|--------|-----------|----------|------------------------------------------|
