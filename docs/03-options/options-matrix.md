@@ -2,7 +2,7 @@
 
 Score 1-5 (5 = best). Weights must add to 100%.
 
-**Status:** v2 for Sprint 1 (cost scores re-based on the synthetic-data cost model) · Owner: Solution Architect. The weights were set *before* scoring, from the sponsor's
+**Status:** v2 for Sprint 1 (cost scores re-based on the synthetic-data cost model) · Owner: Rahul Bhosale (Solution Architect). The weights were set *before* scoring, from the sponsor's
 priorities and the success criteria. Each member scored alone first, then the team agreed these scores together.
 
 | Criterion | Weight | A. KB copilot | B. Deterministic workflow | C. Agent with approval gate |

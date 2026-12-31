@@ -12,7 +12,9 @@ For **every** project task, refer to the project brief first:
 
 ## Team context
 
-- The user is **Nirmal Kumar (M4)**, **Platform and DevOps** in Sprint 1. The rotation is in `README.md`.
+- The user is **Nirmal Kumar (M4)**, **Platform and DevOps** in Sprint 1. The other available members are **Rahul Bhosale (M2, TL 1)**, Solution Architect,
+  and **Vivek Joshi (M5)**, Trust and Eval. All other seats are Not available. The rotation is in `README.md`.
+- Client Lead and AI Builder have no available owner in Sprint 1: flag, don't assign.
 - Sprint 1 Platform and DevOps deliverables (brief §3): repo and CI skeleton; budgets and cost alarms.
 
 ## Conventions (brief §4)

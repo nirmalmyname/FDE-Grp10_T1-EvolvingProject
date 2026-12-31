@@ -9,38 +9,37 @@ Project brief: [`docs/00-program/Evolving_Project_Settlement_Desk_Copilot.pdf`](
 
 ## Team and roles
 
-The brief (§1) sizes teams at 4–5; Group 10 has 8 members per the programme's Sprint 1 checklist.
-Roles rotate every sprint; nobody holds the same role twice. Every merge is reviewed by someone in a
-**different** role. With 8 members and 5 roles, three Sprint 1 roles are held by a pair. Each pair follows the same rotation, so the
-rule still holds for every individual.
+The brief (§1) sizes teams at 4–5. Group 10's grid has 8 seats, of which **3 members are available**; the other seats are marked *Not available*.
+Roles rotate every sprint; nobody holds the same role twice. Every merge is reviewed by someone in a **different** role.
 
 | Member | Sprint 1 (Week 1) role | Sprint 2 | Sprint 3 | Sprint 4 |
 |--------|------------------------|----------|----------|----------|
-| M1 - _name_ | Client Lead | Trust & Eval | Platform | Builder |
-| M2 - _name_ | Solution Architect | Client Lead | Trust & Eval | Platform |
-| M3 - _name_ | AI Builder | Architect | Client Lead | Trust & Eval |
+| M1 - *Not available* | Client Lead | Trust & Eval | Platform | Builder |
+| M2 - **Rahul Bhosale** (TL 1) | **Solution Architect** | Client Lead | Trust & Eval | Platform |
+| M3 - *Not available* | AI Builder | Architect | Client Lead | Trust & Eval |
 | M4 - **Nirmal Kumar** | **Platform & DevOps** | Builder | Architect | Client Lead |
-| M5 - _name_ | Trust & Eval | Platform | Builder | Architect |
-| M6 - _name_ | Client Lead (pair with M1) | Trust & Eval | Platform | Builder |
-| M7 - _name_ | AI Builder (pair with M3) | Architect | Client Lead | Trust & Eval |
-| M8 - _name_ | Trust & Eval (pair with M5) | Platform | Builder | Architect |
+| M5 - **Vivek Joshi** | **Trust & Eval** | Platform | Builder | Architect |
+| M6 - *Not available* | Client Lead | Trust & Eval | Platform | Builder |
+| M7 - *Not available* | AI Builder | Architect | Client Lead | Trust & Eval |
+| M8 - *Not available* | Trust & Eval | Platform | Builder | Architect |
+
+> **Gap:** no available member holds **Client Lead** or **AI Builder** in Sprint 1. Those deliverables have no named owner until the
+> team or mentor assigns cover. Who covers them must also respect the different-role review rule.
 
 Sprint 1 owners of each deliverable:
 
 | Deliverable | Where | Owner (Week 1 role) |
 |-------------|-------|---------------------|
-| Stakeholder map, discovery notes (7 interviews), system inventory | `docs/01-discovery/` | Nirmal Kumar (interviews); Client Lead (map) |
-| Pain-point screen, problem statement, success criteria | `docs/01-discovery/` | Client Lead; Trust & Eval (criteria) |
-| Success-criteria baseline data, problem statement, process maps, value narrative, ROI model v1 | `docs/02-value/README.md` | Client Lead; Trust & Eval (criteria) |
-| Token and AWS cost model, options A/B/C (Pricing Calculator) | `docs/03-options/README.md#cost-model` | Solution Architect (brief §3); AWS price data by Nirmal Kumar |
-| Options matrix, ADR-001 | `docs/03-options/` | Solution Architect |
-| Risk register, data-sensitivity inventory | `docs/05-security/`, `docs/01-discovery/` | Trust & Eval |
-| Data profile and spike log | `docs/01-discovery/data-profile.md` | AI Builder |
-| Synthetic data pack (breaks, trades, SSI) | `data/synthetic/`, `make data` | AI Builder |
-| Repo and CI skeleton | `README.md`, `Makefile`, `.github/workflows/ci.yml` | Nirmal Kumar (Platform & DevOps) |
-| Budgets and cost alarms | `infra/budgets/` | Nirmal Kumar (Platform & DevOps) |
-| Role logs and handover notes | `docs/role-logs/` | Every member |
-| 10-minute executive readout (1.9) | `docs/03-options/readout/` | Client Lead (presents); whole team |
+| Stakeholder map, discovery notes (7 interviews), system inventory | `docs/01-discovery/` | Nirmal Kumar (interviews); Client Lead (map): *not available, cover needed* |
+| Pain-point screen, problem statement | `docs/01-discovery/` | Client Lead: *not available, cover needed* |
+| Success criteria, risk register, data-sensitivity inventory | `docs/01-discovery/`, `docs/05-security/` | Vivek Joshi (Trust & Eval) |
+| Success-criteria baseline data, process maps, value narrative, ROI model v1 | `docs/02-value/README.md` | Client Lead: *not available, cover needed*; Vivek Joshi (criteria baseline) |
+| Token and AWS cost model, options A/B/C (Pricing Calculator) | `docs/03-options/README.md#cost-model` | Rahul Bhosale (Solution Architect); AWS price data by Nirmal Kumar |
+| Options matrix, ADR-001 | `docs/03-options/` | Rahul Bhosale (Solution Architect) |
+| Data profile and spike log; synthetic data pack | `docs/01-discovery/data-profile.md`, `data/synthetic/` | AI Builder: *not available, cover needed* |
+| Repo and CI skeleton; budgets and cost alarms | `README.md`, `Makefile`, `.github/workflows/ci.yml`, `infra/budgets/` | Nirmal Kumar (Platform & DevOps) |
+| Role logs and handover notes | `docs/role-logs/` | Rahul Bhosale, Nirmal Kumar, Vivek Joshi |
+| 10-minute executive readout (1.9) | `docs/03-options/readout/` | Client Lead presents: *not available, cover needed*; whole team |
 
 ## Repository layout
 

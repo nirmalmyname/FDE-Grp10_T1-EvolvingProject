@@ -3,7 +3,7 @@
 Acceptance: at least 5 measurable metrics with baseline, target and how measured; must include accuracy, time saved, cost per break and a safety metric (unapproved writes = 0).
 These feed `backend/evals/run_evals.py` thresholds in Sprint 4.
 
-**Status:** v1 final for Sprint 1 · Owner: Trust and Eval. Baselines are client-stated (brief §1), to be verified
+**Status:** v1 final for Sprint 1 · Owner: Vivek Joshi (Trust and Eval). Baselines are client-stated (brief §1), to be verified
 against ticket exports. Targets are for the pilot scope (SSI, allocation, price/quantity, unmatched confirmation).
 
 | # | Metric | Baseline (source) | Pilot target | How measured | Eval / dashboard hook |

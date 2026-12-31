@@ -1,6 +1,6 @@
 # Risk register (seed, Sprint 1, Trust and Eval)
 
-**Status:** v1 final for Sprint 1. It becomes the input to the threat model (3.6) and the Sprint 4 risk log (4.5).
+**Status:** v1 final for Sprint 1 · Owner: Vivek Joshi (Trust and Eval). It becomes the input to the threat model (3.6) and the Sprint 4 risk log (4.5).
 Likelihood and impact are rated H/M/L.
 
 | ID | Risk | Category | L | I | Mitigation (planned) | Owner | Increment |

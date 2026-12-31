@@ -2,7 +2,7 @@
 
 - **Status:** accepted (Sprint 1 review)
 - **Date:** Day 5–6, Sprint 1
-- **Deciders (role):** Solution Architect (author), Client Lead, Trust and Eval (review)
+- **Deciders (role):** Rahul Bhosale (Solution Architect, author); Vivek Joshi (Trust and Eval, review); Client Lead: not available
 
 ## Context
 

@@ -1,6 +1,6 @@
 # Handover note - Platform and DevOps, Sprint 1 -> Sprint 2
 
-From: Nirmal Kumar (M4)  To: M5 and M8 (Platform and DevOps in Sprint 2). Half a page.
+From: Nirmal Kumar (M4)  To: Vivek Joshi (M5), Platform and DevOps in Sprint 2. Half a page.
 
 - **Open issues:**
   - The budget stack is validated but **not deployed**. Run `make budgets-deploy EMAIL=<team email>`, confirm the SNS email, then run `make budgets-check` and record the result in `infra/budgets/README.md`.
