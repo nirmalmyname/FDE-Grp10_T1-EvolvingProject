@@ -17,9 +17,9 @@ Discover · frame · value · options  |  Synthetic data only
 | **1,200** (up to 1,600 at month-end) | **22 min** (ticket timestamps) | **35%** (to senior or compliance) | **6%** (ageing report) |
 
 - The shorter settlement cycle roughly halves the time available to fix a break, with no new headcount this year
-- About half of breaks (SSI 28% + allocation 20%) are fixed the same way: check a reference record, then email
+- About half of breaks (SSI 28% + allocation 20% = 48%, M; the ops lead estimates 55%, S) are fixed the same way: check a reference record, then email
 - Analysts spend their time searching SOPs, swivel-chairing two systems and writing emails, not judging
-- All numbers are said by the client (S), not yet measured. We verify them against ticket exports in Sprint 2
+- The headline numbers above are said by the client (S), not yet measured. We verify them against ticket exports in Sprint 2
 
 > Speaker notes: 0:30-1:30. Lead with the sponsor's own numbers. Stress they are client-stated (S) and we will measure them. Quote: 'Analysts would not touch routine breaks.'
 

@@ -6,7 +6,7 @@
 
 ## Context
 
-About 1,200 breaks a day; about 55% are SSI mismatches or missing allocations, fixed by a reference check plus an email.
+About 1,200 breaks a day; about half (48% M, synthetic tickets; ~55% S, ops lead) are SSI mismatches or missing allocations, fixed by a reference check plus an email.
 Compliance requires four-eyes on every outbound message and no autonomous writes. Settlement Core takes only a batch file
 (18:00 IST in, 20:00 IST response). The sponsor asked for "full automation".
 

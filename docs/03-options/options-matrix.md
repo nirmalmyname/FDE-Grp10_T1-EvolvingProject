@@ -18,7 +18,7 @@ priorities and the success criteria. Each member scored alone first, then the te
 
 | Criterion | A | B | C |
 |-----------|---|---|---|
-| Fit | Helps only the "read the SOP" step. No drafting or lookups, so it moves SC-2 and SC-4 little. | Classifies, cites, looks up and drafts for the ~55% SSI/allocation majority (PP-01, PP-02). Weak on corporate actions. | Handles messy emails and corporate actions (PP-05, PP-08) as well. |
+| Fit | Helps only the "read the SOP" step. No drafting or lookups, so it moves SC-2 and SC-4 little. | Classifies, cites, looks up and drafts for the ~48–55% SSI/allocation share (PP-01, PP-02). Weak on corporate actions. | Handles messy emails and corporate actions (PP-05, PP-08) as well. |
 | Cost ([cost model](README.md#cost-model)) | $392/mo, ≈ ₹1.2/break. Tied cheapest: the KB floor is 92% of it | $392/mo, ≈ ₹1.2/break. Tied cheapest, and it drafts and looks up records | $1,795/mo, ≈ ₹5.6/break, **over the SC-3 target of ₹5**; reasoning tokens are more than half of model cost |
 | Feasibility | KB only; done in Sprint 2 | Skeleton graph already runs 5 golden cases offline (spike S-2) | Tool choice, step budget, MCP and AgentCore add work and risk in our timeframe |
 | Adoption | Low disruption, but analysts still do the swivel-chair work | Draft-and-approve matches what compliance said it would accept (I-3) and keeps analysts in control (I-2) | Harder to explain variable paths to the ops lead and compliance |

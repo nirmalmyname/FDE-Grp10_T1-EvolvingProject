@@ -22,7 +22,8 @@ One page. Must be confirmed by the client role-player.
 - **Assumptions:**
   - The baseline numbers are client-stated and will be verified against ticket exports in Sprint 2.
   - Loaded analyst cost is ₹12/min (illustrative).
-  - About 60% of breaks are covered by the copilot.
+  - Coverage: triage covers all six break types; drafted messages cover the four routine types (SSI, allocation,
+    price/quantity, unmatched confirmation: 80% of volume, M); about 10% of breaks fall back to manual (ROI base case, A).
   - Bedrock models are available in the approved region.
   - The synthetic data pack is representative.
 - **Constraints:**

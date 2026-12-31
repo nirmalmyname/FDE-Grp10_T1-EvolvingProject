@@ -415,7 +415,7 @@ indifferent to AI drafting as long as a named person stands behind the message."
 | Handling time | 22 min | S | Ticket timestamps (AI Builder, 20 tickets) |
 | Escalated | 35% | S | Ticket tags |
 | Open after T+2 | 6% | S | Ageing report |
-| SSI + allocation share | 55% | S | Ticket tags |
+| SSI + allocation share | 55% (ops lead) vs 48% (300 synthetic tickets) | S / M | Ticket tags; `data/synthetic/breaks.csv` |
 | Second-round emails | 30% (desk) / 25% (counterparty view) | S | Mailbox sample |
 | Analyst cost | ₹12/min | S | Finance |
 | Fail cost | "a few lakh a week" | S | Finance controller |
