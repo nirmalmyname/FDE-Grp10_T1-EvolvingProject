@@ -1,4 +1,4 @@
-.PHONY: install dev-api dev-web test lint format eval check
+.PHONY: install dev-api dev-web dev-web-studio smoke test lint format eval check
 
 install:          ## install backend + frontend dependencies
 	cd backend && uv sync
@@ -12,6 +12,9 @@ dev-web:          ## React dev server on http://127.0.0.1:5173
 
 dev-web-studio:   ## React dev server behind the SageMaker Studio Jupyter proxy
 	cd frontend && VITE_BASE=/jupyterlab/default/proxy/absolute/5173/ npm run dev
+
+smoke:            ## increment 1.0: one real Bedrock Converse call (needs SDC_BEDROCK_MODEL_ID)
+	cd backend && uv run python scripts/converse_smoke.py
 
 lint:
 	cd backend && uv run ruff check . && uv run ruff format --check .
