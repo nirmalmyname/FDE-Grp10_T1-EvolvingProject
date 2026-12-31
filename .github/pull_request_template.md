@@ -8,6 +8,7 @@
 - [ ] Eval numbers before / after (if prompts or retrieval changed):
 
 ## Checklist
+- [ ] One increment only (branch `sprint<N>/<id>-<slug>`)
 - [ ] Reviewed by someone in a **different role**
 - [ ] No secrets, keys or real client data
 - [ ] No account numbers in logs, fixtures or screenshots
