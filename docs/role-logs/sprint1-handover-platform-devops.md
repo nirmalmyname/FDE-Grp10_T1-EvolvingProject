@@ -1,6 +1,6 @@
 # Handover note - Platform and DevOps, Sprint 1 -> Sprint 2
 
-From: Nirmal Kumar (M4)  To: Vivek Joshi (M5), Platform and DevOps in Sprint 2. Half a page.
+From: Nirmal Kumar (M4)  To: M5, Platform and DevOps in Sprint 2. Half a page.
 
 - **Open issues:**
   - The budget stack is validated but **not deployed**. Run `make budgets-deploy EMAIL=<team email>`, confirm the SNS email, then run `make budgets-check` and record the result in `infra/budgets/README.md`.
@@ -17,3 +17,4 @@ From: Nirmal Kumar (M4)  To: Vivek Joshi (M5), Platform and DevOps in Sprint 2. 
   - Regenerate data and tables with `make data` and `make value-model`. `test_synthetic_data.py` fails if `data/synthetic` is stale.
   - Keep SOP buckets and the KB in `ap-south-1` with KMS.
   - Log tokens per call from 2.1 onwards, so the cost model can move from assumed to measured.
+  - One PR per increment (`sprint2/<id>-<slug>`), reviewed by a different role and merged before the next one starts. Sprint 1 went out as one large PR at sprint close.

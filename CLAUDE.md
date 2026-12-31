@@ -3,7 +3,7 @@
 ## Source of truth
 
 For **every** project task, refer to the project brief first:
-`docs/Evolving_Project_Settlement_Desk_Copilot.pdf` (identical copy in `docs/00-program/`).
+`docs/00-program/Evolving_Project_Settlement_Desk_Copilot.pdf`. All program PDFs live in `docs/00-program/` only; don't add copies elsewhere.
 
 - Increments, acceptance criteria, sprint exit gates and role deliverables come from the brief
   (§2 sprint map, §3 "Who owns what", sprint pages, §4 engineering conventions, Appendix A/B).
@@ -12,8 +12,8 @@ For **every** project task, refer to the project brief first:
 
 ## Team context
 
-- The user is **Nirmal Kumar (M4)**, **Platform and DevOps** in Sprint 1. The other available members are **Rahul Bhosale (M2, TL 1)**, Solution Architect,
-  and **Vivek Joshi (M5)**, Trust and Eval. All other seats are Not available. The rotation is in `README.md`.
+- The user is **Nirmal Kumar (M4)**, **Platform and DevOps** in Sprint 1. All other seats are Not available.
+  Credit Solution Architect (M2) and Trust and Eval (M5) work to the role and seat, not to a person. The rotation is in `README.md`.
 - Client Lead and AI Builder have no available owner in Sprint 1: flag, don't assign.
 - Sprint 1 Platform and DevOps deliverables (brief §3): repo and CI skeleton; budgets and cost alarms.
 
