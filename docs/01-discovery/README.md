@@ -93,8 +93,8 @@ Asked about the worst case if one is handled wrongly: "A fail. Penalties, and a 
 can show it cuts handling time and fails."
 
 **Follow-ups:**
-- Routine-break share: Client Lead, from the ops lead (I-2).
-- Fail cost: Client Lead, from the finance controller.
+- Routine-break share: Client Lead (Rahul Joshi (fictional team member)), from the ops lead (I-2).
+- Fail cost: Client Lead (Rahul Joshi (fictional team member)), from the finance controller.
 - Cost model before the budget talk: Solution Architect (1.7).
 
 **Best question asked:** "What would full automation look like on a normal Tuesday?"
@@ -193,7 +193,7 @@ an analyst approving an AI draft counts as four-eyes."
 **Follow-ups:**
 - Written four-eyes interpretation: Trust and Eval, by the Day 5 options review.
 - Audit trail fields mapped to the `log` node: AI Builder (2.6).
-- Introduction to the DPO: Client Lead.
+- Introduction to the DPO: Client Lead (Rahul Joshi (fictional team member)).
 
 **Best question asked:** "What would you need to see to sign off a pilot?"
 

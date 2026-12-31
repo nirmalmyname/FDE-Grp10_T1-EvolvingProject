@@ -1,6 +1,6 @@
 # 02-value
 
-Owned artefacts for this area (brief §3, Sprint 1):
+Owned artefacts for this area (brief §3, Sprint 1). Client Lead: Rahul Joshi (fictional team member); drafted by Nirmal Kumar as cover:
 
 - Success criteria with baseline data (1.4)
 - Problem statement (1.5)

@@ -2,7 +2,7 @@
 
 Acceptance: every pain point tagged rule / RPA / workflow / RAG / agent with one line of why; at least 2 explicitly rejected as agent candidates.
 
-**Status:** v1 final for Sprint 1 · Sources: brief §1 baseline and break mix, synthetic role-played interviews (I-1 to I-7 in [README.md](README.md#discovery-interview-notes-increment-13---synthetic)).
+**Status:** v1 final for Sprint 1 · Owner: Client Lead (Rahul Joshi (fictional team member); drafted by Nirmal Kumar as cover) · Sources: brief §1 baseline and break mix, synthetic role-played interviews (I-1 to I-7 in [README.md](README.md#discovery-interview-notes-increment-13---synthetic)).
 
 | ID | Pain point | Break type (share) | Source | Tag | Why (one line) | Agent candidate? |
 |----|-----------|--------------------|--------|-----|----------------|------------------|

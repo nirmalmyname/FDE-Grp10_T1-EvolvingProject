@@ -5,10 +5,10 @@ Source for `sprint1-executive-readout.pptx`; regenerate with `uv run --with pyth
 ## 1. Settlement Desk Copilot
 
 Sprint 1 readout to the Head of Settlement Operations  
-Group 10, Team 1: Nirmal Kumar (Platform & DevOps)  
+Group 10, Team 1: Rahul Joshi (fictional team member), Client Lead · Nirmal Kumar (Platform & DevOps)  
 Discover · frame · value · options  |  Synthetic data only
 
-> Speaker notes: 0:00-0:30. Purpose: agree the problem, the value case and the recommended option, and get five decisions from you at the end.
+> Speaker notes: 0:00-0:30. Presenter: Rahul Joshi (fictional team member), Client Lead. Purpose: agree the problem, the value case and the recommended option, and get five decisions from you at the end.
 
 ## 2. The desk is running out of time to fix breaks
 

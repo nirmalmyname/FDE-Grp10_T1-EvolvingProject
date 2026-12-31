@@ -14,7 +14,9 @@ For **every** project task, refer to the project brief first:
 
 - The user is **Nirmal Kumar (M4)**, **Platform and DevOps** in Sprint 1. All other seats are Not available.
   Credit Solution Architect (M2) and Trust and Eval (M5) work to the role and seat, not to a person. The rotation is in `README.md`.
-- Client Lead and AI Builder have no available owner in Sprint 1: flag, don't assign.
+- Client Lead (M1) is **Rahul Joshi (fictional team member)**. Always label him as a fictional team member. Nirmal drafted the Client Lead
+  deliverables as cover; Rahul Joshi is the Client Lead reviewer and readout presenter.
+- AI Builder has no available owner in Sprint 1: flag, don't assign.
 - Sprint 1 Platform and DevOps deliverables (brief §3): repo and CI skeleton; budgets and cost alarms.
 
 ## Conventions (brief §4)

@@ -7,7 +7,7 @@ AI-assisted: written with Claude Code (brief §4 disclosure). I can explain ever
     - Repo and CI skeleton: README with the team and deliverable owners, Makefile targets, CI (ruff, pytest, offline eval gate, vitest, build).
     - Budgets and cost alarms: `infra/budgets/` (account $500 and Bedrock $150 budgets, cost-anomaly monitor, `make budgets-check`).
   - **Supporting the Solution Architect (M2):** in-region AWS list prices for the cost model (`docs/03-options/cost_model.py`), and the two AWS Pricing Calculator estimates (B $398.68, C $2,226.05), reconciled in `docs/03-options/README.md` §8.
-  - **Co-ownership split: cover for the unfilled seats.** No available member holds Client Lead or AI Builder in Sprint 1 (README team table), so I covered these:
+  - **Co-ownership split: cover for the unfilled seats.** The Client Lead seat (M1) is held by Rahul Joshi (fictional team member), and no available member holds AI Builder (README team table). I drafted these as cover; Rahul Joshi reviews the Client Lead items:
 
     | Deliverable | Seat covered | Where |
     |-------------|--------------|-------|
@@ -33,7 +33,7 @@ AI-assisted: written with Claude Code (brief §4 disclosure). I can explain ever
   - **Budgets as CloudFormation for now.** The alarm exists in Sprint 1 without pre-empting the CDK/Terraform decision in 4.6.
   - **Reported honest gaps:** the vector store is over 90% of the A/B cost, and the to-be time of 14.1 min just misses SC-2 (≤ 14 min).
 - **What I merged (PR links):**
-  - Pull request `sprint1/close-artefacts` → `main` (7 commits, `9558acd` … `49e682d`), review requested from the Solution Architect (M2) and Trust and Eval (M5) seats: <https://github.com/nirmalmyname/FDE-Grp10_T1-EvolvingProject/compare/main...sprint1/close-artefacts>. Replace this with the PR URL once it is open.
+  - Pull request `sprint1/close-artefacts` → `main` (7 commits, `9558acd` … `49e682d`), review requested from Client Lead Rahul Joshi (fictional team member): <https://github.com/nirmalmyname/FDE-Grp10_T1-EvolvingProject/compare/main...sprint1/close-artefacts>. Replace this with the PR URL once it is open.
 - **What I would change:**
   - Raise PRs per increment with cross-role review from Day 2, instead of one large PR at sprint close.
   - Deploy the budget stack on Day 3, and log real token counts from the first Converse call before estimating.

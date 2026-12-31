@@ -23,8 +23,8 @@ SLIDES = [
     {
         "title": "Settlement Desk Copilot",
         "subtitle": "Sprint 1 readout to the Head of Settlement Operations\n"
-        "Group 10, Team 1: Nirmal Kumar (Platform & DevOps)\nDiscover · frame · value · options  |  Synthetic data only",
-        "notes": "0:00-0:30. Purpose: agree the problem, the value case and the recommended option, "
+        "Group 10, Team 1: Rahul Joshi (fictional team member), Client Lead · Nirmal Kumar (Platform & DevOps)\nDiscover · frame · value · options  |  Synthetic data only",
+        "notes": "0:00-0:30. Presenter: Rahul Joshi (fictional team member), Client Lead. Purpose: agree the problem, the value case and the recommended option, "
         "and get five decisions from you at the end.",
     },
     {

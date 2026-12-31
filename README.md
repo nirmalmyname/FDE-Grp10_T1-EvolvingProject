@@ -9,12 +9,12 @@ Project brief: [`docs/00-program/Evolving_Project_Settlement_Desk_Copilot.pdf`](
 
 ## Team and roles
 
-The brief (§1) sizes teams at 4–5. Group 10's grid has 8 seats, of which **1 member is available**; the other seats are marked *Not available*.
+The brief (§1) sizes teams at 4–5. Group 10's grid has 8 seats, of which **1 member is available**, plus **Rahul Joshi (fictional team member)** in the Client Lead seat (M1); the other seats are marked *Not available*.
 Roles rotate every sprint; nobody holds the same role twice. Every merge is reviewed by someone in a **different** role.
 
 | Member | Sprint 1 (Week 1) role | Sprint 2 | Sprint 3 | Sprint 4 |
 |--------|------------------------|----------|----------|----------|
-| M1 - *Not available* | Client Lead | Trust & Eval | Platform | Builder |
+| M1 - **Rahul Joshi (fictional team member)** | **Client Lead** | Trust & Eval | Platform | Builder |
 | M2 - *Not available* | Solution Architect | Client Lead | Trust & Eval | Platform |
 | M3 - *Not available* | AI Builder | Architect | Client Lead | Trust & Eval |
 | M4 - **Nirmal Kumar** | **Platform & DevOps** | Builder | Architect | Client Lead |
@@ -23,7 +23,8 @@ Roles rotate every sprint; nobody holds the same role twice. Every merge is revi
 | M7 - *Not available* | AI Builder | Architect | Client Lead | Trust & Eval |
 | M8 - *Not available* | Trust & Eval | Platform | Builder | Architect |
 
-> **Gap:** no available member holds **Client Lead** or **AI Builder** in Sprint 1. Those deliverables have no named owner until the
+> **Client Lead (M1)** is Rahul Joshi (fictional team member). Nirmal Kumar drafted the Client Lead deliverables as cover; Rahul Joshi reviews them and presents the readout.
+> **Gap:** no available member holds **AI Builder** in Sprint 1. Those deliverables have no named owner until the
 > team or mentor assigns cover. Who covers them must also respect the different-role review rule.
 > **Solution Architect (M2)** and **Trust & Eval (M5)** work is credited to the seat, with no named member.
 
@@ -31,16 +32,16 @@ Sprint 1 owners of each deliverable:
 
 | Deliverable | Where | Owner (Week 1 role) |
 |-------------|-------|---------------------|
-| Stakeholder map, discovery notes (7 interviews), system inventory | `docs/01-discovery/` | Nirmal Kumar (interviews); Client Lead (map): *not available, cover needed* |
-| Pain-point screen, problem statement | `docs/01-discovery/` | Client Lead: *not available, cover needed* |
+| Stakeholder map, discovery notes (7 interviews), system inventory | `docs/01-discovery/` | Nirmal Kumar (interviews); Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover) (map) |
+| Pain-point screen, problem statement | `docs/01-discovery/` | Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover) |
 | Success criteria, risk register, data-sensitivity inventory | `docs/01-discovery/`, `docs/05-security/` | Trust & Eval (M5) |
-| Success-criteria baseline data, process maps, value narrative, ROI model v1 | `docs/02-value/README.md` | Client Lead: *not available, cover needed*; Trust & Eval (M5, criteria baseline) |
+| Success-criteria baseline data, process maps, value narrative, ROI model v1 | `docs/02-value/README.md` | Client Lead: Rahul Joshi (fictional team member), review; drafted by Nirmal Kumar (cover); Trust & Eval (M5, criteria baseline) |
 | Token and AWS cost model, options A/B/C (Pricing Calculator) | `docs/03-options/README.md#cost-model` | Solution Architect (M2); AWS price data by Nirmal Kumar |
 | Options matrix, ADR-001 | `docs/03-options/` | Solution Architect (M2) |
 | Data profile and spike log; synthetic data pack | `docs/01-discovery/data-profile.md`, `data/synthetic/` | AI Builder: *not available, cover needed* |
 | Repo and CI skeleton; budgets and cost alarms | `README.md`, `Makefile`, `.github/workflows/ci.yml`, `infra/budgets/` | Nirmal Kumar (Platform & DevOps) |
-| Role logs and handover notes | `docs/role-logs/` | Nirmal Kumar |
-| 10-minute executive readout (1.9) | `docs/03-options/readout/` | Client Lead presents: *not available, cover needed*; whole team |
+| Role logs and handover notes | `docs/role-logs/` | Nirmal Kumar; Rahul Joshi (fictional team member) (to add) |
+| 10-minute executive readout (1.9) | `docs/03-options/readout/` | Client Lead presents: Rahul Joshi (fictional team member); whole team |
 
 ## Repository layout
 
